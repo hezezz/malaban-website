@@ -236,6 +236,8 @@
         "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
     } }
   </script>
+  <link rel="modulepreload" href="https://unpkg.com/three@0.170.0/build/three.module.min.js">
+  <link rel="modulepreload" href="assets/truck3d.js">
   <script type="module" src="assets/truck3d.js"></script>
 </head>
 <body class="bg-paper text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
@@ -279,7 +281,7 @@
       </div>
     </div>
 
-    <div id="mobileDrawer" class="lg:hidden border-t border-slate-200 bg-white px-4">
+    <div id="mobileDrawer" class="lg:hidden absolute left-0 right-0 top-full border-t border-b border-slate-200 bg-white/95 backdrop-blur-xl shadow-lg px-4">
       <div class="py-2 divide-y divide-slate-200">
         <a href="#services" class="mobile-item flex items-center justify-between py-3 text-sm font-medium text-slate-800">
           <span>Services</span>
@@ -322,11 +324,13 @@
         </p>
 
         <!-- Brand lockup, laid out like the A.M. Aliman banner -->
-        <div data-anim class="mt-6 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 sm:gap-5">
-          <span class="keycap w-20 h-20 sm:w-28 sm:h-28 p-2 rounded-[22px]"><img src="assets/logo.jpg" alt="A.M. Aliman logo" class="w-full h-full object-cover rounded-[16px]"></span>
-          <div class="text-center sm:text-left">
-            <h1 class="font-display font-extrabold text-brand-800 text-5xl sm:text-7xl xl:text-8xl tracking-tight leading-[0.9]">A.M. Aliman</h1>
-            <p class="mt-2 font-display font-extrabold text-green-600 text-xl sm:text-3xl leading-tight">Siphoning &amp; Plumbing Services</p>
+        <div data-anim class="mt-6 flex flex-col items-center lg:items-start">
+          <div class="flex flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4">
+            <span class="keycap w-12 h-12 sm:w-14 sm:h-14 p-1.5 rounded-[14px] flex-shrink-0"><img src="assets/logo.jpg" alt="A.M. Aliman logo" class="w-full h-full object-cover rounded-[10px]"></span>
+            <div class="text-left">
+              <h1 class="font-display font-extrabold text-brand-800 text-3xl sm:text-5xl xl:text-6xl tracking-tight leading-[0.95]">A.M. Aliman</h1>
+              <p class="mt-1 font-display font-extrabold text-green-600 text-sm sm:text-2xl leading-tight">Siphoning &amp; Plumbing Services</p>
+            </div>
           </div>
         </div>
 
@@ -338,12 +342,12 @@
 
         <p data-anim class="mt-5 text-slate-600 text-sm sm:text-base max-w-lg mx-auto lg:mx-0">Pozo negro cleaning, septic tank siphoning and declogging. <span class="hand text-xl sm:text-2xl text-brand-700 whitespace-nowrap">mabilis at malinis!</span></p>
 
-        <div data-anim class="mt-7 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
-          <a href="#stage-intake" class="thumb-btn w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm bg-brand-800 hover:bg-brand-900 active:scale-95 text-white transition-all">
+        <div data-anim class="mt-7 flex flex-col lg:flex-row items-center justify-center lg:justify-start gap-3 max-w-md lg:max-w-none mx-auto lg:mx-0">
+          <a href="#stage-intake" class="thumb-btn w-full lg:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm bg-brand-800 hover:bg-brand-900 active:scale-95 text-white transition-all">
             <i data-lucide="truck" class="w-4 h-4"></i>
             <span>Book Siphoning</span>
           </a>
-          <a href="tel:09499777000" class="thumb-btn w-full sm:w-auto inline-flex items-center justify-center gap-2.5 pl-6 pr-2 py-2 rounded-full font-semibold text-sm bg-white hover:bg-sky-50 border border-sky-200 active:scale-95 text-brand-800 transition-all">
+          <a href="tel:09499777000" class="thumb-btn w-full lg:w-auto inline-flex items-center justify-center gap-2.5 pl-6 pr-2 py-2 rounded-full font-semibold text-sm bg-white hover:bg-sky-50 border border-sky-200 active:scale-95 text-brand-800 transition-all">
             <i data-lucide="phone" class="w-4 h-4"></i>
             <span>Call us</span>
             <span class="px-3 py-1.5 rounded-full bg-green-600 text-white text-xs tabular-nums">0949-977-7000</span>
@@ -363,7 +367,7 @@
       <div class="lg:col-span-5 relative">
         <div class="absolute inset-x-6 top-10 bottom-6 rounded-full bg-[radial-gradient(closest-side,rgba(56,160,230,0.22),transparent)] blur-2xl" aria-hidden="true"></div>
 
-        <svg id="truckSvg" viewBox="0 0 680 360" class="relative w-full h-auto transition-opacity duration-500" role="img" aria-labelledby="truckTitle">
+        <svg id="truckSvg" viewBox="0 0 680 360" class="relative w-full h-auto opacity-0 transition-opacity duration-500" role="img" aria-labelledby="truckTitle">
           <title id="truckTitle">A.M. Aliman vacuum tanker truck</title>
           <defs>
             <linearGradient id="tankG" x1="0" y1="0" x2="0" y2="1">
@@ -1017,6 +1021,9 @@ ASAP</span>
   <!-- FUNNEL INTERACTIVITY SCRIPT -->
   <script>
     lucide.createIcons();
+    setTimeout(() => {
+      if (!document.querySelector('#truck3d canvas')) document.getElementById('truckSvg')?.classList.remove('opacity-0');
+    }, 3500);
 
     const mobileToggle = document.getElementById('mobileMenuToggle');
     const mobileDrawer = document.getElementById('mobileDrawer');
@@ -1089,7 +1096,8 @@ ASAP</span>
       btn.className = 'intake-prop-btn ios-spring active py-2 px-2 rounded-lg font-semibold text-xs sm:text-sm bg-white text-slate-900 shadow-sm flex items-center justify-center gap-1.5 active:scale-95';
     }
 
-    // 60fps iOS Quintic Deceleration Scrolling (Respects Reduced Motion)
+    // GSAP-powered 60fps smooth scroll (uses behavior:'instant' per tick so CSS scroll-smooth never lags)
+    let activeScrollTween = null;
     function smoothScrollTo(targetId) {
       const el = document.getElementById(targetId);
       if (!el) return;
@@ -1097,29 +1105,23 @@ ASAP</span>
       const nav = document.querySelector('nav');
       const headerH = header ? header.getBoundingClientRect().height : 0;
       const navH = nav ? nav.getBoundingClientRect().height : 0;
-      const offset = headerH + navH + 28;
+      const offset = headerH + navH + 24;
       const targetY = Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - offset);
 
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        window.scrollTo(0, targetY);
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !window.gsap) {
+        window.scrollTo({ top: targetY, behavior: 'instant' });
         return;
       }
 
-      const startY = window.pageYOffset;
-      const diff = targetY - startY;
-      const duration = 680;
-      let startTime = null;
-
-      function step(timestamp) {
-        if (!startTime) startTime = timestamp;
-        const elapsed = timestamp - startTime;
-        const t = Math.min(1, elapsed / duration);
-        // iOS-style easeOutQuart deceleration
-        const ease = 1 - Math.pow(1 - t, 4);
-        window.scrollTo(0, startY + diff * ease);
-        if (elapsed < duration) requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
+      if (activeScrollTween) activeScrollTween.kill();
+      const scrollState = { y: window.pageYOffset };
+      activeScrollTween = window.gsap.to(scrollState, {
+        y: targetY,
+        duration: 0.52,
+        ease: 'power3.out',
+        onUpdate: () => window.scrollTo({ top: scrollState.y, behavior: 'instant' }),
+        onComplete: () => { activeScrollTween = null; }
+      });
     }
 
     // Intercept internal hash links to maintain the 28px navbar offset
@@ -1131,8 +1133,8 @@ ASAP</span>
         const targetEl = document.getElementById(targetId);
         if (targetEl) {
           e.preventDefault();
-          smoothScrollTo(targetId);
           setDrawerOpen(false);
+          smoothScrollTo(targetId);
         }
       });
     });

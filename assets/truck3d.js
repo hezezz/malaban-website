@@ -25,12 +25,14 @@ if (mount && webglAvailable()) {
     init();
   } catch (err) {
     console.warn('3D truck unavailable, keeping the drawing.', err);
+    if (fallback) fallback.classList.remove('opacity-0');
   }
+} else if (fallback) {
+  fallback.classList.remove('opacity-0');
 }
 
 function init() {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const finePointer = window.matchMedia('(pointer: fine)').matches;
   const gsap = window.gsap;
 
   // ---------- renderer / scene ----------
@@ -224,26 +226,23 @@ function init() {
     if (controls) controls.update();
   }
 
-  let controls = null;
-  if (finePointer) {
-    controls = new OrbitControls(camera, renderer.domElement);
-    controls.target.copy(target);
-    controls.enableZoom = false;
-    controls.enablePan = false;
-    controls.enableDamping = true;
-    controls.dampingFactor = 0.08;
-    controls.minPolarAngle = 0.95;
-    controls.maxPolarAngle = 1.45;
-    renderer.domElement.style.cursor = 'grab';
-    controls.addEventListener('start', () => {
-      renderer.domElement.style.cursor = 'grabbing';
-      if (idle) idle.pause();
-    });
-    controls.addEventListener('end', () => { renderer.domElement.style.cursor = 'grab'; });
-    if (dragNote) dragNote.classList.remove('hidden');
-  } else {
-    renderer.domElement.style.pointerEvents = 'none'; // keep page scrolling on phones
-  }
+  const controls = new OrbitControls(camera, renderer.domElement);
+  controls.target.copy(target);
+  controls.enableZoom = false;
+  controls.enablePan = false;
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+  controls.minPolarAngle = 0.95;
+  controls.maxPolarAngle = 1.45;
+  // Allow horizontal drag-to-spin while preserving vertical page scroll on touchscreens
+  renderer.domElement.style.touchAction = 'pan-y';
+  renderer.domElement.style.cursor = 'grab';
+  controls.addEventListener('start', () => {
+    renderer.domElement.style.cursor = 'grabbing';
+    if (idle) idle.pause();
+  });
+  controls.addEventListener('end', () => { renderer.domElement.style.cursor = 'grab'; });
+  if (dragNote) dragNote.classList.remove('hidden');
 
   resize();
   new ResizeObserver(resize).observe(mount);
