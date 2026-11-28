@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>A.M. Aliman | Pozo Negro Cleaning &amp; Septic Tank Siphoning</title>
+  <meta name="description" content="24/7 Emergency Malabanan Pozo Negro Cleaning, Septic Tank Siphoning, Declogging, and DENR Hazardous Waste Hauling across Metro Manila & CALABARZON.">
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+
+  <!-- Local Business Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PlumbingService",
+    "name": "A.M. Aliman Siphoning & Plumbing Services",
+    "alternateName": ["A.M. Aliman Malabanan Services", "Malabanan Siphoning Metro Manila"],
+    "image": "https://amalimansiphoning.com/assets/amaliman-banner.jpg",
+    "telephone": "+639499777000",
+    "priceRange": "₱₱",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    ],
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "Metro Manila" },
+      { "@type": "AdministrativeArea", "name": "Cavite" },
+      { "@type": "AdministrativeArea", "name": "Laguna" },
+      { "@type": "AdministrativeArea", "name": "Batangas" },
+      { "@type": "AdministrativeArea", "name": "Rizal" }
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "name": "DENR Waste Hauling Accreditation"
+      }
+    ],
+    "serviceType": [
+      "Septic Tank Siphoning",
+      "Pozo Negro Cleaning",
+      "Mainline Sewer Declogging",
+      "Grease Trap Cleaning",
+      "Hazardous Waste Hauling"
+    ],
+    "url": "https://amalimansiphoning.com"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Outfit', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              500: '#00a896',
+              600: '#028090',
+              700: '#05668d',
+              800: '#0b2545',
+              900: '#07182f',
+              950: '#040d1a',
+            },
+            accent: {
+              400: '#fb8500',
+              500: '#f77f00',
+              600: '#e66b00',
+            }
+          },
+          boxShadow: {
+            'hotelier': '0 20px 40px -15px rgba(7, 24, 47, 0.10)',
+            'hotelier-elevated': '0 25px 60px -20px rgba(7, 24, 47, 0.22)',
+            'tactile': '0 6px 18px rgba(2, 128, 144, 0.22)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --sat: env(safe-area-inset-top, 0px);
+      --sab: env(safe-area-inset-bottom, 0px);
+      --sal: env(safe-area-inset-left, 0px);
+      --sar: env(safe-area-inset-right, 0px);
+    }
+    html {
+      scroll-padding-top: calc(144px + var(--sat) + 28px);
+    }
+    body {
+      padding-left: var(--sal);
+      padding-right: var(--sar);
+      overflow-x: hidden;
+    }
+    .safe-top-header { padding-top: var(--sat); }
+    .safe-footer { padding-bottom: calc(2rem + var(--sab)); }
+    .thumb-btn { min-height: 44px; }
+
+    /* Fix iOS Safari Date & Time Input Width & Overflow Bug */
+    input[type="date"],
+    input[type="time"],
+    input[type="text"],
+    input[type="tel"] {
+      -webkit-appearance: none !important;
+      -moz-appearance: none !important;
+      appearance: none !important;
+      box-sizing: border-box !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      min-width: 0 !important;
+      display: block !important;
+      margin: 0 !important;
+    }
+
+    ::-webkit-date-and-time-value {
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 1.5em;
+    }
+
+    /* Apple Liquid Glass Pop-Up Menu (Matches iOS Weather / Control Surface) */
+    .pill-dropdown-panel {
+      background: rgba(24, 24, 28, 0.84);
+      -webkit-backdrop-filter: blur(28px) saturate(180%);
+      backdrop-filter: blur(28px) saturate(180%);
+      border-radius: 18px;
+      padding: 4px 0;
+      box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      transform-origin: top center;
+      animation: glassMenuIn 0.26s cubic-bezier(0.32, 0.72, 0, 1) forwards;
+    }
+    .pill-dropdown-panel.hidden { display: none; }
+    @keyframes glassMenuIn {
+      0% { opacity: 0; transform: scale(0.94) translateY(-6px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .pill-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 16px;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.94);
+      font-size: 13px;
+      font-weight: 500;
+      text-align: left;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+      transition: background-color 0.16s ease, transform 0.2s cubic-bezier(0.32, 0.72, 0, 1);
+      cursor: pointer;
+    }
+    .pill-option:last-child { border-bottom: none; }
+    .pill-option:hover { background: rgba(255, 255, 255, 0.12); }
+    .pill-option:active { background: rgba(255, 255, 255, 0.18); transform: scale(0.985); }
+    .pill-option .opt-check { opacity: 0; transition: opacity 0.15s ease; flex-shrink: 0; }
+    .pill-option.active-opt { font-weight: 600; color: #ffffff; }
+    .pill-option.active-opt .opt-check { opacity: 1; }
+
+    /* Apple iOS Spring Controls & Glossy Buttons */
+    .ios-spring, .thumb-btn {
+      transition: transform 0.32s cubic-bezier(0.32, 0.72, 0, 1), background-color 0.2s ease, box-shadow 0.25s ease, opacity 0.2s ease;
+    }
+    .glass-gloss {
+      box-shadow: 0 8px 20px -6px rgba(7, 24, 47, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+    }
+
+    /* Animated Mobile Drawer (Top-Right Menu) */
+    #mobileDrawer {
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      transform: translateY(-8px) scale(0.98);
+      transform-origin: top right;
+      transition: max-height 0.38s cubic-bezier(0.32, 0.72, 0, 1), opacity 0.26s ease, transform 0.34s cubic-bezier(0.32, 0.72, 0, 1), padding 0.32s ease;
+      pointer-events: none;
+    }
+    #mobileDrawer.drawer-open {
+      max-height: 360px;
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pill-dropdown-panel, .ios-spring, .thumb-btn, #mobileDrawer, #navPillIndicator {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .pill-dropdown-panel { background: #18181c; backdrop-filter: none; -webkit-backdrop-filter: none; }
+    }
+
+    /* Hide scrollbar on horizontal swipe strip */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .live-pulse { animation: pulseGreen 2s infinite; }
+    @keyframes pulseGreen {
+      0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+    }
+  </style>
+</head>
+<body class="bg-[#fcfdfd] text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+  <!-- TOP 1-LINER EMERGENCY BAR (Zero Overlap) -->
+  <header class="bg-brand-950 text-slate-300 text-xs border-b border-slate-800 sticky top-0 z-50 safe-top-header">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 whitespace-nowrap">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 live-pulse flex-shrink-0"></span>
+        <span class="font-bold text-white tracking-wide uppercase text-[11px]">24/7 Dispatch</span>
+      </div>
+      <span class="text-slate-300 text-[11px] font-medium whitespace-nowrap">NCR &amp; CALABARZON</span>
+    </div>
+  </header>
+
+  <!-- APPLE LIQUID GLASS 1-LINE NAVBAR -->
+  <nav class="bg-white/75 backdrop-blur-2xl saturate-150 sticky top-[33px] z-40 border-b border-slate-200/70 shadow-[0_8px_24px_-12px_rgba(7,24,47,0.12)]">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 gap-2 sm:gap-6">
+        <a href="#" class="flex items-center gap-2 flex-shrink-0 ios-spring active:scale-95">
+          <img src="assets/logo.jpg" alt="A.M. Aliman Logo" class="w-9 h-9 rounded-xl object-cover bg-white shadow-sm border border-slate-200/80">
+          <div class="leading-none">
+            <div class="flex items-center gap-1.5 whitespace-nowrap">
+              <span class="font-display font-extrabold text-sm sm:text-lg tracking-tight text-brand-900">A.M. ALIMAN</span>
+              <span class="hidden sm:inline-block px-1.5 py-0.5 rounded-full text-[9px] font-bold bg-teal-50 text-teal-700 border border-teal-200">DENR</span>
+            </div>
+            <p class="text-[10px] text-slate-500 font-medium mt-0.5 whitespace-nowrap">Siphoning &amp; Plumbing</p>
+          </div>
+        </a>
+
+        <!-- Desktop Liquid Glass Sliding Pill Nav -->
+        <div id="navPillRail" class="hidden lg:flex relative items-center p-1 rounded-full bg-slate-900/5 border border-slate-900/10 backdrop-blur-md text-xs font-semibold text-slate-600 whitespace-nowrap">
+          <span id="navPillIndicator" class="absolute top-1 bottom-1 left-0 rounded-full bg-white shadow-sm border border-slate-200/60 pointer-events-none transition-all duration-[420ms]" style="transition-timing-function: cubic-bezier(0.32, 0.72, 0, 1); opacity: 0;"></span>
+          <a href="#stage-intake" data-nav-pill class="relative z-10 px-3.5 py-1.5 rounded-full hover:text-brand-800 transition-colors flex items-center gap-1.5"><i data-lucide="clipboard-list" class="w-3.5 h-3.5 text-amber-500"></i><span>1. Intake</span></a>
+          <a href="#stage-calendar" data-nav-pill class="relative z-10 px-3.5 py-1.5 rounded-full hover:text-brand-800 transition-colors flex items-center gap-1.5"><i data-lucide="calendar" class="w-3.5 h-3.5 text-teal-600"></i><span>2. Schedule</span></a>
+          <a href="#services" data-nav-pill class="relative z-10 px-3.5 py-1.5 rounded-full hover:text-brand-800 transition-colors flex items-center gap-1.5"><i data-lucide="wrench" class="w-3.5 h-3.5 text-slate-500"></i><span>Services</span></a>
+          <a href="#coverage" data-nav-pill class="relative z-10 px-3.5 py-1.5 rounded-full hover:text-brand-800 transition-colors flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-slate-500"></i><span>Areas</span></a>
+          <a href="#contact" data-nav-pill class="relative z-10 px-3.5 py-1.5 rounded-full hover:text-brand-800 transition-colors flex items-center gap-1.5"><i data-lucide="phone" class="w-3.5 h-3.5 text-slate-500"></i><span>Contact</span></a>
+        </div>
+
+        <div class="flex items-center gap-2 flex-shrink-0">
+          <a href="projects.html" class="hidden md:inline-flex ios-spring items-center justify-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-bold bg-white/70 backdrop-blur-md border border-slate-300/80 text-slate-700 hover:border-brand-600 hover:text-brand-700 active:scale-95 shadow-sm whitespace-nowrap">
+            <i data-lucide="briefcase" class="w-3.5 h-3.5 text-brand-600"></i>
+            <span>Past Work</span>
+          </a>
+          <a href="tel:09499777000" class="ios-spring glass-gloss inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full text-xs font-bold bg-emerald-600/95 hover:bg-emerald-500 text-white active:scale-90 whitespace-nowrap">
+            <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+            <span>Call Now</span>
+          </a>
+          <button id="mobileMenuToggle" type="button" class="lg:hidden ios-spring w-10 h-10 rounded-full bg-white/75 backdrop-blur-md border border-slate-200/90 text-slate-700 hover:bg-white active:scale-90 shadow-sm flex items-center justify-center" aria-label="Toggle menu" aria-expanded="false">
+            <i id="menuIconOpen" data-lucide="menu" class="w-5 h-5 transition-transform duration-300"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="lg:hidden border-t border-slate-200/70 bg-white/85 backdrop-blur-2xl saturate-150 px-4 space-y-1.5 shadow-xl">
+      <div class="py-3 space-y-1.5">
+        <a href="#stage-intake" class="mobile-item ios-spring flex items-center justify-between p-3 rounded-2xl bg-teal-50/90 text-teal-900 font-bold text-xs active:scale-[0.98]">
+          <span class="flex items-center gap-2"><i data-lucide="clipboard-list" class="w-4 h-4 text-amber-500"></i> Step 1: Quick Intake Form</span>
+          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </a>
+        <a href="#stage-calendar" class="mobile-item ios-spring flex items-center justify-between p-3 rounded-2xl hover:bg-slate-900/5 text-slate-800 font-semibold text-xs active:scale-[0.98]">
+          <span class="flex items-center gap-2"><i data-lucide="calendar" class="w-4 h-4 text-teal-600"></i> Step 2: Dispatch Calendar</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="projects.html" class="mobile-item ios-spring flex items-center justify-between p-3 rounded-2xl hover:bg-slate-900/5 text-slate-800 font-semibold text-xs active:scale-[0.98]">
+          <span class="flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-brand-600"></i> Field Portfolio &amp; Cleaning</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#coverage" class="mobile-item ios-spring flex items-center justify-between p-3 rounded-2xl hover:bg-slate-900/5 text-slate-800 font-semibold text-xs active:scale-[0.98]">
+          <span class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-slate-500"></i> Dispatch Areas</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- STAGE 2: MOBILE-FIRST LANDING PAGE (TRUST + SOS)                      -->
+  <!-- ===================================================================== -->
+  <section id="stage-landing" class="bg-gradient-to-b from-brand-900 via-brand-800 to-slate-900 text-white pt-8 pb-10 sm:pt-12 sm:pb-14">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+        
+        <!-- Top SOS + Headline + Thumb-Friendly Service Pills -->
+        <div class="lg:col-span-6 text-left space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[11px] font-bold text-teal-200">
+            <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+            <span>DENR Certified • 30–60 Min Dispatch</span>
+          </div>
+
+          <h1 class="font-display text-2xl sm:text-4xl lg:text-[46px] font-extrabold tracking-tight leading-[1.1] text-white uppercase">
+            Pozo Negro Cleaning <br class="hidden sm:inline">
+            <span class="text-teal-300">&amp; Septic Tank Siphoning</span>
+          </h1>
+
+          <!-- Single Book Siphoning CTA (Extra Call button removed) -->
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a href="#stage-intake" class="thumb-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-bold text-xs sm:text-sm bg-teal-500 hover:bg-teal-400 active:scale-95 text-slate-950 shadow-lg transition-all">
+              <span>Book Siphoning</span>
+              <i data-lucide="arrow-down" class="w-4 h-4"></i>
+            </a>
+          </div>
+
+          <!-- Thumb-Friendly Quick Service Bullets -->
+          <div class="grid grid-cols-2 gap-2 pt-1">
+            <button type="button" onclick="quickSelectService('Septic Tank Siphoning (Pozo Negro)', 'Septic Tank Siphoning')" class="thumb-btn p-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-left flex items-center gap-2 text-xs font-bold text-white transition-all">
+              <i data-lucide="truck" class="w-4 h-4 text-teal-300 flex-shrink-0"></i>
+              <span>Septic Siphoning</span>
+            </button>
+            <button type="button" onclick="quickSelectService('Main Pipeline / Sewer Declogging', 'Mainline Declogging')" class="thumb-btn p-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-left flex items-center gap-2 text-xs font-bold text-white transition-all">
+              <i data-lucide="git-merge" class="w-4 h-4 text-amber-300 flex-shrink-0"></i>
+              <span>Declogging</span>
+            </button>
+            <button type="button" onclick="quickSelectService('Manual Septic Vault Cleaning & Sludge', 'Hard Sludge Removal')" class="thumb-btn p-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-left flex items-center gap-2 text-xs font-bold text-white transition-all">
+              <i data-lucide="shovel" class="w-4 h-4 text-cyan-300 flex-shrink-0"></i>
+              <span>Hard Sludge Clean</span>
+            </button>
+            <button type="button" onclick="quickSelectService('Hazardous / Chemical Waste Hauling', 'Hazardous Waste Hauling')" class="thumb-btn p-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-left flex items-center gap-2 text-xs font-bold text-white transition-all">
+              <i data-lucide="biohazard" class="w-4 h-4 text-rose-300 flex-shrink-0"></i>
+              <span>DENR Hazmat</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Middle: Fleet Showcase / Field Visual -->
+        <div class="lg:col-span-6">
+          <div class="rounded-3xl overflow-hidden shadow-2xl border-2 border-white/15 bg-slate-950">
+            <img src="assets/amaliman-banner.jpg" alt="A.M. Aliman Official Vacuum Siphoning Fleet" class="w-full h-auto object-cover block">
+            <div class="bg-slate-900 px-4 py-2.5 flex items-center justify-between text-xs border-t border-slate-800">
+              <span class="flex items-center gap-2 font-bold text-white">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 live-pulse"></span>
+                <span>A.M. Aliman Vacuum Tankers Ready</span>
+              </span>
+              <span class="text-teal-300 font-bold">NCR &amp; CALABARZON</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom of Stage 2: Compact Swipeable Trust Cards (Crew & Trucks + Recent Real Photos & Reviews) -->
+      <div class="mt-8 flex lg:grid lg:grid-cols-2 gap-3 sm:gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-1">
+        
+        <div class="min-w-[85%] sm:min-w-[48%] lg:min-w-0 snap-start rounded-2xl bg-white/10 border border-white/15 p-3.5 flex items-center gap-3.5 backdrop-blur-sm">
+          <img src="assets/work-hazmat-tanker.jpg" alt="About Our Crew and Trucks" class="w-20 h-16 rounded-xl object-cover flex-shrink-0 border border-white/20">
+          <div class="text-left">
+            <span class="text-[10px] font-bold uppercase text-teal-300">About Our Crew &amp; Trucks</span>
+            <h3 class="font-bold text-xs sm:text-sm text-white mt-0.5">DENR-Certified Tankers &amp; PPE Crew</h3>
+            <p class="text-[11px] text-slate-300 mt-0.5">Odorless vacuum hoses &amp; hydro-jetters.</p>
+          </div>
+        </div>
+
+        <a href="projects.html" class="min-w-[85%] sm:min-w-[48%] lg:min-w-0 snap-start rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 p-3.5 flex items-center justify-between gap-3 backdrop-blur-sm transition-all">
+          <div class="flex items-center gap-3.5">
+            <img src="assets/work-night-dispatch.jpg" alt="Recent Real Photos and Reviews" class="w-20 h-16 rounded-xl object-cover flex-shrink-0 border border-white/20">
+            <div class="text-left">
+              <span class="text-[10px] font-bold uppercase text-amber-300">Real Field Photos</span>
+              <h3 class="font-bold text-xs sm:text-sm text-white mt-0.5">Makati, Pasig, Cavite &amp; Tagaytay</h3>
+              <p class="text-[11px] text-slate-300 mt-0.5">View 12 completed field jobs →</p>
+            </div>
+          </div>
+          <i data-lucide="chevron-right" class="w-5 h-5 text-teal-300 flex-shrink-0"></i>
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- STAGE 3: QUICK MOBILE INTAKE FORM (Step 1 of 2)                       -->
+  <!-- ===================================================================== -->
+  <section id="stage-intake" class="scroll-mt-48 py-10 sm:py-14 bg-slate-50 border-b border-slate-200/80">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      
+      <div class="bg-white rounded-3xl shadow-hotelier-elevated p-5 sm:p-8 border border-slate-200/80 mx-auto">
+        
+        <!-- Progress Bar: Step 1 of 2 (Centered Header) -->
+        <div class="text-center mb-6">
+          <div class="flex items-center justify-between text-xs font-bold mb-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-brand-800 text-white text-[10px] uppercase tracking-wider">Step 1 of 2</span>
+            <span class="text-brand-700 font-bold">Quick Intake</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden mb-3">
+            <div class="h-full w-1/2 bg-gradient-to-r from-brand-600 to-teal-500 rounded-full transition-all duration-300"></div>
+          </div>
+          <h2 class="font-display text-xl sm:text-2xl font-extrabold text-slate-900 text-center">
+            Tell Us What Needs Fixing
+          </h2>
+        </div>
+
+        <div class="space-y-4">
+          
+          <!-- 1. Property Type (Residential / Commercial / Industrial) -->
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2 text-center sm:text-left">Property Type</label>
+            <div class="grid grid-cols-3 gap-2">
+              <button type="button" onclick="setIntakeProperty('Residential', this)" class="intake-prop-btn active py-2.5 px-3 rounded-xl font-bold text-xs bg-brand-800 text-white shadow-sm flex items-center justify-center gap-1.5 transition-all active:scale-95">
+                <i data-lucide="home" class="w-3.5 h-3.5"></i><span>Residential</span>
+              </button>
+              <button type="button" onclick="setIntakeProperty('Commercial', this)" class="intake-prop-btn py-2.5 px-3 rounded-xl font-bold text-xs bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1.5 transition-all active:scale-95">
+                <i data-lucide="store" class="w-3.5 h-3.5"></i><span>Commercial</span>
+              </button>
+              <button type="button" onclick="setIntakeProperty('Industrial', this)" class="intake-prop-btn py-2.5 px-3 rounded-xl font-bold text-xs bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1.5 transition-all active:scale-95">
+                <i data-lucide="factory" class="w-3.5 h-3.5"></i><span>Industrial</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Service Needed (Apple Liquid Glass Pop-Up Menu) -->
+          <div class="relative dropdown-wrapper">
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5 text-center sm:text-left">Service Needed</label>
+            <button type="button" onclick="togglePillMenu('menuIntakeService')" class="ios-spring w-full h-12 px-4 bg-white/90 hover:bg-white border border-slate-300/90 rounded-xl font-semibold text-sm text-slate-800 flex items-center justify-between gap-2 shadow-sm active:scale-[0.985]">
+              <span id="labelIntakeService" class="truncate">Septic Tank Siphoning (Pozo Negro)</span>
+              <i data-lucide="chevrons-up-down" class="w-4 h-4 text-slate-500 flex-shrink-0"></i>
+            </button>
+            <input type="hidden" id="intakeService" value="Septic Tank Siphoning (Pozo Negro)">
+            <div id="menuIntakeService" class="pill-dropdown-panel hidden absolute left-0 right-0 mt-2 z-50">
+              <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Septic Tank Siphoning (Pozo Negro)', 'Septic Tank Siphoning (Pozo Negro)', 'menuIntakeService')" class="pill-option active-opt"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Septic Tank Siphoning (Pozo Negro)</span></span><i data-lucide="truck" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+              <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Main Pipeline / Sewer Declogging', 'Mainline / Sewer Declogging', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Mainline / Sewer Declogging</span></span><i data-lucide="git-merge" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+              <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Kitchen Sink / Lababo Declogging', 'Kitchen Sink / Lababo Declogging', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Kitchen Sink / Lababo Declogging</span></span><i data-lucide="utensils" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+              <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Manual Septic Vault Cleaning & Sludge', 'Hard Sludge Manual Cleaning', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Hard Sludge Manual Cleaning</span></span><i data-lucide="shovel" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+              <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Grease Trap Cleaning (Commercial)', 'Grease Trap Cleaning', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Grease Trap Cleaning</span></span><i data-lucide="drum" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+              <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Hazardous / Chemical Waste Hauling', 'Hazardous Waste Hauling (DENR)', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Hazardous Waste Hauling (DENR)</span></span><i data-lucide="biohazard" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+            </div>
+          </div>
+
+          <!-- 3. Barangay / City Address -->
+          <div>
+            <label for="intakeAddress" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5 text-center sm:text-left">Barangay / City Address</label>
+            <input type="text" id="intakeAddress" maxlength="180" placeholder="e.g. Brgy. Commonwealth, Quezon City" class="w-full h-12 px-4 bg-white/90 border border-slate-300/90 rounded-xl text-sm font-medium text-slate-800 text-center sm:text-left focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white shadow-sm">
+          </div>
+
+          <!-- 3b. Landmark & Truck Access (Helps drivers on narrow streets) -->
+          <div class="space-y-3">
+            <div>
+              <label for="intakeLandmark" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5 text-center sm:text-left">Landmark <span class="font-normal lowercase text-slate-400">(optional)</span></label>
+              <input type="text" id="intakeLandmark" maxlength="100" placeholder="e.g. Near blue chapel or corner sari-sari store" class="w-full h-11 px-4 bg-white/90 border border-slate-300/90 rounded-xl text-sm font-medium text-slate-800 text-center sm:text-left focus:outline-none focus:ring-2 focus:ring-teal-500 focus:bg-white shadow-sm">
+            </div>
+            <div class="relative dropdown-wrapper">
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5 text-center sm:text-left">Truck Access <span class="font-normal lowercase text-slate-400">(optional)</span></label>
+              <button type="button" onclick="togglePillMenu('menuTruckAccess')" class="ios-spring w-full h-12 px-4 bg-white/90 hover:bg-white border border-slate-300/90 rounded-xl font-semibold text-sm text-slate-800 flex items-center justify-between gap-2 shadow-sm active:scale-[0.985]">
+                <span id="labelTruckAccess" class="truncate text-slate-500 font-medium">Select truck access...</span>
+                <i data-lucide="chevrons-up-down" class="w-4 h-4 text-slate-500 flex-shrink-0"></i>
+              </button>
+              <input type="hidden" id="intakeTruckAccess" value="">
+              <div id="menuTruckAccess" class="pill-dropdown-panel hidden absolute left-0 right-0 mt-2 z-50">
+                <button type="button" onclick="pickIntakePill('intakeTruckAccess', 'labelTruckAccess', 'Can park in front', 'Can park in front', 'menuTruckAccess')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Can park in front</span></span><i data-lucide="truck" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+                <button type="button" onclick="pickIntakePill('intakeTruckAccess', 'labelTruckAccess', 'Narrow street', 'Narrow street', 'menuTruckAccess')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Narrow street</span></span><i data-lucide="route" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+                <button type="button" onclick="pickIntakePill('intakeTruckAccess', 'labelTruckAccess', 'Gate pass needed', 'Gate pass needed', 'menuTruckAccess')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Gate pass needed</span></span><i data-lucide="shield-check" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Urgency Select (Apple Liquid Glass Pop-Up Menu) -->
+          <div class="relative dropdown-wrapper">
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5 text-center sm:text-left">Urgency Level</label>
+            <button type="button" onclick="togglePillMenu('menuIntakeUrgency')" class="ios-spring w-full h-12 px-4 bg-white/90 hover:bg-white border border-slate-300/90 rounded-xl font-semibold text-sm text-slate-800 flex items-center justify-between gap-2 shadow-sm active:scale-[0.985]">
+              <span id="labelIntakeUrgency" class="truncate">Urgent Emergency (Today ASAP)</span>
+              <i data-lucide="chevrons-up-down" class="w-4 h-4 text-slate-500 flex-shrink-0"></i>
+            </button>
+            <input type="hidden" id="intakeUrgency" value="Urgent Emergency (Today ASAP)">
+            <div id="menuIntakeUrgency" class="pill-dropdown-panel hidden absolute left-0 right-0 mt-2 z-50">
+              <button type="button" onclick="pickIntakePill('intakeUrgency', 'labelIntakeUrgency', 'Urgent Emergency (Today ASAP)', 'Urgent Emergency (Today ASAP)', 'menuIntakeUrgency')" class="pill-option active-opt"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Urgent Emergency (Today ASAP)</span></span><i data-lucide="zap" class="w-4 h-4 text-amber-400 flex-shrink-0"></i></button>
+              <button type="button" onclick="pickIntakePill('intakeUrgency', 'labelIntakeUrgency', 'Within 24 Hours', 'Within 24 Hours', 'menuIntakeUrgency')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Within 24 Hours</span></span><i data-lucide="clock" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+              <button type="button" onclick="pickIntakePill('intakeUrgency', 'labelIntakeUrgency', 'Scheduled Maintenance', 'Scheduled Maintenance', 'menuIntakeUrgency')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Scheduled Maintenance</span></span><i data-lucide="calendar" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+            </div>
+          </div>
+
+          <!-- Big Contrasting CTA: CONTINUE TO CALENDAR -->
+          <button type="button" onclick="goToCalendarStage()" class="thumb-btn glass-gloss w-full py-3.5 px-6 rounded-full font-extrabold text-sm bg-gradient-to-r from-brand-700 to-teal-600 hover:from-brand-800 hover:to-teal-700 text-white active:scale-95 flex items-center justify-center gap-2 uppercase tracking-wide">
+            <span>Continue to Calendar</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- STAGE 4: MOBILE DISPATCH & BOOKING CALENDAR (Step 2 of 2)             -->
+  <!-- ===================================================================== -->
+  <section id="stage-calendar" class="scroll-mt-48 py-10 sm:py-14 bg-white border-b border-slate-200/80">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      
+      <div class="bg-[#f8fafc] rounded-3xl shadow-hotelier p-5 sm:p-8 border border-slate-200/90 mx-auto overflow-visible">
+        
+        <!-- Progress Bar: Step 2 of 2 (Centered Header) -->
+        <div class="text-center mb-6">
+          <div class="flex items-center justify-between text-xs font-bold mb-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-teal-600 text-white text-[10px] uppercase tracking-wider">Step 2 of 2</span>
+            <span class="text-emerald-700 font-bold">Dispatch Calendar</span>
+          </div>
+          <div class="w-full h-2 rounded-full bg-slate-200 overflow-hidden mb-3">
+            <div class="h-full w-full bg-gradient-to-r from-teal-500 to-emerald-500 rounded-full"></div>
+          </div>
+          <h2 class="font-display text-xl sm:text-2xl font-extrabold text-slate-900 text-center">
+            Pick Dispatch Date &amp; Time
+          </h2>
+          <p id="rescheduleBanner" class="hidden mt-2 inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold"></p>
+        </div>
+
+        <form id="calendarBookingForm" onsubmit="lockScheduleAndConfirm(event)" class="space-y-5">
+          
+          <!-- Urgent Same-Day Dispatch Swipe Toggle -->
+          <div class="p-4 rounded-2xl bg-white border border-slate-200 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="zap" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <p class="font-bold text-xs sm:text-sm text-slate-900">Urgent Same-Day Dispatch</p>
+                <p class="text-[11px] text-slate-500">Priority truck rollout (30–60 min ETA)</p>
+              </div>
+            </div>
+            <label class="relative inline-flex items-center cursor-pointer flex-shrink-0">
+              <input type="checkbox" id="sameDayToggle" checked onchange="toggleSameDay(this)" class="sr-only peer">
+              <div class="w-12 h-7 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-5 after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-teal-600"></div>
+            </label>
+          </div>
+
+          <!-- Direct Customizable Apple Liquid Glass Calendar & 3-Column Time Picker -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full min-w-0">
+            <div class="w-full min-w-0 relative dropdown-wrapper">
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5 text-center sm:text-left">Select Date</label>
+              <button type="button" onclick="togglePillMenu('menuCalendarDate')" class="ios-spring w-full h-12 px-4 bg-white hover:bg-slate-50 border border-slate-300/90 rounded-xl font-semibold text-sm text-slate-800 flex items-center justify-between gap-2 shadow-sm active:scale-[0.985]">
+                <span id="labelCalendarDate" class="truncate">Nov 26, 2026</span>
+                <i data-lucide="calendar" class="w-4 h-4 text-teal-600 flex-shrink-0"></i>
+              </button>
+              <input type="date" id="calendarDateInput" required class="sr-only" tabindex="-1">
+              <div id="menuCalendarDate" class="pill-dropdown-panel hidden absolute left-0 right-0 sm:min-w-[290px] mt-2 z-50 p-4">
+                <div class="flex items-center justify-between mb-3">
+                  <span id="calMonthLabel" class="text-sm font-bold text-white tracking-tight">November 2026</span>
+                  <div class="flex items-center gap-1.5">
+                    <button type="button" onclick="shiftCalMonth(-1)" class="ios-spring w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center active:scale-90" aria-label="Previous month">
+                      <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                    </button>
+                    <button type="button" onclick="shiftCalMonth(1)" class="ios-spring w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center active:scale-90" aria-label="Next month">
+                      <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="grid grid-cols-7 text-center text-[10px] font-bold uppercase text-white/50 mb-1.5">
+                  <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                </div>
+                <div id="calDaysGrid" class="grid grid-cols-7 gap-1 text-center text-xs"></div>
+                <div class="mt-3 pt-2.5 border-t border-white/10 flex items-center justify-between">
+                  <span class="text-[10px] text-white/50 font-medium">Tap any date</span>
+                  <button type="button" onclick="selectTodayDate()" class="ios-spring px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-white text-[11px] font-bold active:scale-95">Today</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="w-full min-w-0 relative dropdown-wrapper">
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5 text-center sm:text-left">Set Preferred Time</label>
+              <button type="button" onclick="togglePillMenu('menuCalendarTime')" class="ios-spring w-full h-12 px-4 bg-white hover:bg-slate-50 border border-slate-300/90 rounded-xl font-semibold text-sm text-slate-800 flex items-center justify-between gap-2 shadow-sm active:scale-[0.985]">
+                <span id="labelCalendarTime" class="truncate">9:00 AM</span>
+                <i data-lucide="clock" class="w-4 h-4 text-teal-600 flex-shrink-0"></i>
+              </button>
+              <input type="time" id="calendarTimeInput" required value="09:00" class="sr-only" tabindex="-1">
+              <div id="menuCalendarTime" class="pill-dropdown-panel hidden absolute left-0 right-0 mt-2 z-50 p-3.5">
+                <div class="grid grid-cols-3 gap-1.5 text-center text-[10px] font-bold uppercase text-white/50 mb-2">
+                  <span>Hour</span><span>Min</span><span>AM/PM</span>
+                </div>
+                <div class="grid grid-cols-3 gap-1.5">
+                  <div id="timeHourCol" class="max-h-44 overflow-y-auto no-scrollbar space-y-1 pr-0.5"></div>
+                  <div id="timeMinCol" class="max-h-44 overflow-y-auto no-scrollbar space-y-1 px-0.5"></div>
+                  <div id="timeAmPmCol" class="space-y-1.5 pl-0.5"></div>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-white/10 flex justify-end">
+                  <button type="button" onclick="document.getElementById('menuCalendarTime').classList.add('hidden')" class="ios-spring px-4 py-1.5 rounded-full bg-teal-500 hover:bg-teal-400 text-slate-950 text-xs font-extrabold active:scale-95">Done</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Details (Centered on Mobile) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="custName" class="block text-xs font-bold text-slate-700 mb-1 text-center sm:text-left">Your Name</label>
+              <input type="text" id="custName" required maxlength="80" placeholder="Juan dela Cruz" class="w-full h-12 px-3.5 bg-white border border-slate-300 rounded-xl text-sm font-medium text-center sm:text-left focus:outline-none focus:ring-2 focus:ring-teal-500">
+            </div>
+            <div>
+              <label for="custPhone" class="block text-xs font-bold text-slate-700 mb-1 text-center sm:text-left">Mobile Number</label>
+              <input type="tel" id="custPhone" required placeholder="09XX XXX XXXX" maxlength="13" class="w-full h-12 px-3.5 bg-white border border-slate-300 rounded-xl text-sm font-medium text-center sm:text-left focus:outline-none focus:ring-2 focus:ring-teal-500">
+            </div>
+          </div>
+
+          <div>
+            <label for="custEmail" class="block text-xs font-bold text-slate-700 mb-1 text-center sm:text-left">Email Address <span class="font-normal text-slate-400">(for booking confirmation)</span></label>
+            <input type="email" id="custEmail" required maxlength="120" placeholder="juan@example.com" class="w-full h-12 px-3.5 bg-white border border-slate-300 rounded-xl text-sm font-medium text-center sm:text-left focus:outline-none focus:ring-2 focus:ring-teal-500">
+          </div>
+
+          <!-- Anti-bot honeypot (invisible to humans) -->
+          <input type="text" id="hpWebsite" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden">
+
+          <!-- RA 10173 Data Privacy Consent (Unchecked by default so client explicitly agrees) -->
+          <label class="flex items-start gap-2.5 text-[11px] text-slate-600 cursor-pointer select-none px-1">
+            <input type="checkbox" id="privacyConsent" required class="mt-0.5 w-4 h-4 rounded border-slate-300 text-teal-600 focus:ring-teal-500 flex-shrink-0">
+            <span>I consent to A.M. Aliman collecting my booking details solely for service dispatch per the <a href="privacy.html" class="text-teal-700 font-bold underline">Privacy Policy &amp; Terms</a> (RA 10173).</span>
+          </label>
+
+          <!-- Big BOOK DISPATCH TRUCK Button -->
+          <button id="bookSubmitBtn" type="submit" class="thumb-btn w-full py-3.5 px-6 rounded-full font-extrabold text-sm bg-gradient-to-r from-accent-500 to-amber-500 hover:from-accent-600 hover:to-amber-600 text-white shadow-lg active:scale-95 transition-all flex items-center justify-center gap-2 uppercase tracking-wide disabled:opacity-60 disabled:cursor-not-allowed">
+            <i data-lucide="truck" class="w-4 h-4"></i>
+            <span>Book Dispatch Truck</span>
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- STAGE 5: MOBILE CONFIRMATION & PREP                                   -->
+  <!-- ===================================================================== -->
+  <section id="stage-confirmation" class="scroll-mt-48 py-10 sm:py-14 bg-slate-900 text-white">
+    <div class="max-w-3xl mx-auto px-3 sm:px-6">
+      
+      <div class="bg-white/5 border border-white/15 rounded-3xl p-5 sm:p-8 backdrop-blur-md">
+        
+        <!-- Confirmation Badge -->
+        <div class="text-center mb-6">
+          <div class="w-14 h-14 rounded-full bg-emerald-500/20 border-2 border-emerald-400 text-emerald-400 flex items-center justify-center mx-auto mb-3">
+            <i data-lucide="check" class="w-7 h-7"></i>
+          </div>
+          <h2 class="font-display text-xl sm:text-2xl font-extrabold text-emerald-400 break-words leading-snug px-1" id="confirmHeadline">
+            Your Schedule is Locked in!
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1.5" id="confirmSummaryText">
+            Select your service &amp; date above and tap "Book Dispatch Truck" to generate your live dispatch ticket.
+          </p>
+        </div>
+
+        <!-- Signal-Yellow ETA / Arrival Window Card -->
+        <div id="etaSignalCard" class="hidden mb-4 rounded-2xl bg-[#F5B70A] text-[#10262B] p-4 flex items-center justify-between gap-3 shadow-md">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-[#10262B] text-[#F5B70A] flex items-center justify-center flex-shrink-0">
+              <i data-lucide="truck" class="w-5 h-5"></i>
+            </div>
+            <div class="min-w-0">
+              <p id="etaTicketRef" class="text-[11px] font-bold uppercase tracking-wide opacity-80 truncate">Urgent Dispatch</p>
+              <p id="etaMainText" class="text-lg font-extrabold leading-tight">ETA: 30–60 min</p>
+            </div>
+          </div>
+          <span id="etaBadgeText" class="px-2.5 py-1.5 rounded-xl bg-[#10262B]/10 text-xs font-extrabold text-center leading-tight flex-shrink-0 whitespace-pre-line">Today
+ASAP</span>
+        </div>
+
+        <!-- Live Dispatch Ticket Preview Card -->
+        <div id="dispatchTicketCard" class="hidden mb-5 rounded-2xl bg-gradient-to-br from-amber-500/15 via-slate-950/80 to-emerald-500/15 border border-amber-400/40 p-4 sm:p-5 shadow-lg">
+          <div class="flex flex-col items-center text-center gap-1.5 pb-3 mb-3 border-b border-white/10">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500 text-slate-950 text-[11px] font-black uppercase tracking-wider whitespace-nowrap">
+              <i data-lucide="siren" class="w-3.5 h-3.5"></i>
+              <span>Urgent Dispatch Ticket</span>
+            </span>
+            <span id="ticketIdBadge" class="font-mono text-xs sm:text-sm font-bold text-emerald-300 tracking-wide">#AMA-NEW</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-200">
+            <div><span class="text-slate-400">Client:</span> <strong id="tktName" class="text-white">—</strong></div>
+            <div><span class="text-slate-400">Mobile:</span> <strong id="tktPhone" class="text-emerald-300">—</strong></div>
+            <div><span class="text-slate-400">Property:</span> <strong id="tktProp" class="text-white">—</strong></div>
+            <div><span class="text-slate-400">Service:</span> <strong id="tktService" class="text-teal-300">—</strong></div>
+            <div class="sm:col-span-2"><span class="text-slate-400">Address:</span> <strong id="tktAddress" class="text-white">—</strong></div>
+            <div><span class="text-slate-400">Urgency:</span> <strong id="tktUrgency" class="text-amber-300">—</strong></div>
+            <div><span class="text-slate-400">Schedule:</span> <strong id="tktSchedule" class="text-white">—</strong></div>
+          </div>
+          <div class="flex items-center justify-center gap-2.5 mt-4 pt-3 border-t border-white/10">
+            <button type="button" onclick="openHotlineModal()" class="flex-1 py-2.5 px-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all shadow-sm">
+              <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+              <span>Call Dispatcher</span>
+            </button>
+            <button type="button" onclick="smoothScrollTo('stage-calendar')" class="flex-1 py-2.5 px-3 rounded-full bg-white/10 hover:bg-white/20 text-amber-300 border border-amber-400/30 text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all">
+              <i data-lucide="calendar-clock" class="w-3.5 h-3.5"></i>
+              <span>Reschedule</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Pre-Service Checklist -->
+        <div class="bg-slate-950/60 border border-white/10 rounded-2xl p-4 sm:p-5 mb-5">
+          <h3 class="font-bold text-xs sm:text-sm uppercase tracking-wider text-teal-300 mb-3 flex items-center gap-2">
+            <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+            <span>Pre-Service Checklist</span>
+          </h3>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200 font-medium">
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+              <span>Locate septic tank cover / manhole access</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+              <span>Keep driveway / truck pathway clear for hoses</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+              <span>Keep pets safely indoors before crew arrival</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Subtle 1-Liner SMS & WhatsApp Dispatch Updates -->
+        <div class="bg-white text-slate-900 rounded-2xl p-4 mb-3 shadow-md text-center">
+          <p class="font-bold text-xs text-slate-700 flex items-center justify-center gap-1.5 mb-3">
+            <i data-lucide="bell-ring" class="w-4 h-4 text-teal-600"></i>
+            <span>SMS &amp; WhatsApp Dispatch Updates</span>
+          </p>
+          <div class="flex items-center justify-center gap-2.5">
+            <a id="confirmWaBtn" href="https://wa.me/639551168000" target="_blank" rel="noopener noreferrer" class="thumb-btn flex-1 max-w-[160px] py-2 px-4 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i><span>WhatsApp</span>
+            </a>
+            <button id="confirmCallBtn" type="button" onclick="openHotlineModal()" class="thumb-btn flex-1 max-w-[160px] py-2 px-4 rounded-full bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all shadow-sm">
+              <i data-lucide="phone-call" class="w-3.5 h-3.5 text-emerald-400"></i>
+              <span>Call Hotline</span>
+            </button>
+          </div>
+          <div class="flex items-center justify-center gap-2.5 mt-2.5 pt-2.5 border-t border-slate-100">
+            <button id="confirmReschedBtn" type="button" onclick="smoothScrollTo('stage-calendar')" class="flex-1 max-w-[160px] py-2 px-3 rounded-full bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-[11px] font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all">
+              <i data-lucide="calendar-clock" class="w-3.5 h-3.5"></i>
+              <span>Reschedule Slot</span>
+            </button>
+            <a id="confirmCancelWaBtn" href="https://wa.me/639551168000" target="_blank" rel="noopener noreferrer" class="flex-1 max-w-[160px] py-2 px-3 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-[11px] font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all">
+              <i data-lucide="message-square" class="w-3.5 h-3.5"></i>
+              <span>Message to Reschedule</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dispatch Status Note (Only ONE Call Button Remains in Navbar) -->
+        <div class="py-2.5 px-4 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center gap-2 text-xs font-medium text-teal-200">
+          <i data-lucide="radio" class="w-4 h-4 text-emerald-400 live-pulse"></i>
+          <span id="dispatchStatusNote">Dispatcher notified • Live tracking link sent via SMS / WhatsApp</span>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMPACT SERVICES & COVERAGE REFERENCE -->
+  <section id="services" class="py-10 sm:py-14 bg-white border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+        <div>
+          <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-teal-700 bg-teal-50 border border-teal-200 px-3 py-0.5 rounded-full mb-2">All Services</span>
+          <h2 class="font-display text-xl sm:text-3xl font-extrabold text-slate-900 whitespace-nowrap">Siphoning &amp; Plumbing</h2>
+        </div>
+        <a href="projects.html" class="text-xs font-bold text-brand-700 hover:underline flex items-center gap-1">
+          <span>See 12 Real Field Photos &amp; Cleaning Work</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
+        <div class="p-4 sm:p-5 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-teal-400 hover:shadow-md hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-xs sm:text-base text-slate-900 flex items-center gap-1.5"><i data-lucide="truck" class="w-4 h-4 text-brand-600"></i> Septic Siphoning</h3>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-1.5">Per-truckload odorless pozo negro vacuuming.</p>
+          </div>
+          <button onclick="quickSelectService('Septic Tank Siphoning (Pozo Negro)', 'Septic Tank Siphoning (Pozo Negro)')" class="group/s thumb-btn mt-4 w-full min-h-[44px] py-2.5 px-4 rounded-full bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all shadow-sm">
+            <span>Book Service</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/s:translate-x-0.5 transition-transform"></i>
+          </button>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-teal-400 hover:shadow-md hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-xs sm:text-base text-slate-900 flex items-center gap-1.5"><i data-lucide="git-merge" class="w-4 h-4 text-teal-600"></i> Mainline Declogging</h3>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-1.5">Hydro-jetting &amp; motorized root rodding.</p>
+          </div>
+          <button onclick="quickSelectService('Main Pipeline / Sewer Declogging', 'Mainline / Sewer Declogging')" class="group/s thumb-btn mt-4 w-full min-h-[44px] py-2.5 px-4 rounded-full bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all shadow-sm">
+            <span>Book Service</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/s:translate-x-0.5 transition-transform"></i>
+          </button>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-teal-400 hover:shadow-md hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-xs sm:text-base text-slate-900 flex items-center gap-1.5"><i data-lucide="utensils" class="w-4 h-4 text-cyan-600"></i> Sink &amp; Lababo</h3>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-1.5">Tile-safe kitchen sink &amp; floor drain clearing.</p>
+          </div>
+          <button onclick="quickSelectService('Kitchen Sink / Lababo Declogging', 'Kitchen Sink / Lababo Declogging')" class="group/s thumb-btn mt-4 w-full min-h-[44px] py-2.5 px-4 rounded-full bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all shadow-sm">
+            <span>Book Service</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/s:translate-x-0.5 transition-transform"></i>
+          </button>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-teal-400 hover:shadow-md hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-xs sm:text-base text-slate-900 flex items-center gap-1.5"><i data-lucide="shovel" class="w-4 h-4 text-amber-600"></i> Hard Sludge Clean</h3>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-1.5">Manual vault scraping for 5+ year tanks.</p>
+          </div>
+          <button onclick="quickSelectService('Manual Septic Vault Cleaning & Sludge', 'Hard Sludge Manual Cleaning')" class="group/s thumb-btn mt-4 w-full min-h-[44px] py-2.5 px-4 rounded-full bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all shadow-sm">
+            <span>Book Service</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/s:translate-x-0.5 transition-transform"></i>
+          </button>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-teal-400 hover:shadow-md hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-xs sm:text-base text-slate-900 flex items-center gap-1.5"><i data-lucide="drum" class="w-4 h-4 text-indigo-600"></i> Grease Trap</h3>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-1.5">Commercial restaurant &amp; mall grease servicing.</p>
+          </div>
+          <button onclick="quickSelectService('Grease Trap Cleaning (Commercial)', 'Grease Trap Cleaning')" class="group/s thumb-btn mt-4 w-full min-h-[44px] py-2.5 px-4 rounded-full bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all shadow-sm">
+            <span>Book Service</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/s:translate-x-0.5 transition-transform"></i>
+          </button>
+        </div>
+
+        <div class="p-4 sm:p-5 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-teal-400 hover:shadow-md hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+          <div>
+            <h3 class="font-bold text-xs sm:text-base text-slate-900 flex items-center gap-1.5"><i data-lucide="biohazard" class="w-4 h-4 text-rose-600"></i> DENR Hazmat</h3>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-1.5">Certified toxic/corrosive waste with COT.</p>
+          </div>
+          <button onclick="quickSelectService('Hazardous / Chemical Waste Hauling', 'Hazardous Waste Hauling (DENR)')" class="group/s thumb-btn mt-4 w-full min-h-[44px] py-2.5 px-4 rounded-full bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-all shadow-sm">
+            <span>Book Service</span> <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover/s:translate-x-0.5 transition-transform"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COVERAGE AREAS -->
+  <section id="coverage" class="py-10 sm:py-14 bg-[#f8fafc]">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="mb-6">
+        <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-teal-700 bg-teal-50 border border-teal-200 px-3 py-0.5 rounded-full mb-2">Coverage</span>
+        <h2 class="font-display text-xl sm:text-3xl font-extrabold text-slate-900 whitespace-nowrap">Active Dispatch Areas</h2>
+      </div>
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="p-4 rounded-2xl bg-white border border-slate-200/90">
+          <p class="font-bold text-xs sm:text-sm text-slate-900 mb-1 flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-teal-600"></i> Metro Manila</p>
+          <p class="text-[11px] text-slate-600">QC, Manila, Makati, Taguig, Pasig, Parañaque, Las Piñas</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-slate-200/90">
+          <p class="font-bold text-xs sm:text-sm text-slate-900 mb-1 flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-teal-600"></i> Cavite</p>
+          <p class="text-[11px] text-slate-600">Bacoor, Imus, Dasma, Gen. Trias, Silang, Tagaytay</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-slate-200/90">
+          <p class="font-bold text-xs sm:text-sm text-slate-900 mb-1 flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-teal-600"></i> Laguna</p>
+          <p class="text-[11px] text-slate-600">San Pedro, Biñan, Sta. Rosa, Cabuyao, Calamba</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-slate-200/90">
+          <p class="font-bold text-xs sm:text-sm text-slate-900 mb-1 flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-teal-600"></i> Batangas &amp; Rizal</p>
+          <p class="text-[11px] text-slate-600">Batangas City, Lipa, Antipolo, Cainta, Taytay</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEDICATED CONTACT & OFFICIAL CHANNELS SECTION (1-Liner Header & Clean Cards) -->
+  <section id="contact" class="py-10 sm:py-14 bg-white border-t border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="mb-6">
+        <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-brand-700 bg-brand-50 border border-brand-200 px-3 py-0.5 rounded-full mb-2">Contact Us</span>
+        <h2 class="font-display text-xl sm:text-3xl font-extrabold text-slate-900 whitespace-nowrap">Official Contact Channels</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        <a href="tel:09499777000" class="p-4 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-emerald-400 active:scale-[0.98] transition-all block">
+          <p class="font-bold text-[11px] text-slate-500 uppercase flex items-center gap-1.5"><i data-lucide="phone-call" class="w-3.5 h-3.5 text-emerald-600"></i> Smart Hotline</p>
+          <p class="font-extrabold text-sm text-slate-900 mt-1 whitespace-nowrap">0949-977-7000</p>
+        </a>
+        <button type="button" onclick="openHotlineModal()" class="w-full text-left p-4 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-emerald-400 active:scale-[0.98] transition-all block cursor-pointer">
+          <p class="font-bold text-[11px] text-slate-500 uppercase flex items-center gap-1.5"><i data-lucide="phone-call" class="w-3.5 h-3.5 text-emerald-600"></i> Globe Hotline</p>
+          <p class="font-extrabold text-sm text-slate-900 mt-1 whitespace-nowrap">0955-116-8000</p>
+        </button>
+        <a href="https://shorturl.at/iqt68" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-blue-400 active:scale-[0.98] transition-all block">
+          <p class="font-bold text-[11px] text-slate-500 uppercase flex items-center gap-1.5"><i data-lucide="facebook" class="w-3.5 h-3.5 text-blue-600"></i> Facebook Page</p>
+          <p class="font-extrabold text-sm text-blue-700 mt-1 whitespace-nowrap">A.M. Aliman Services</p>
+        </a>
+        <a href="mailto:adrianaliman86@gmail.com" class="p-4 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-amber-400 active:scale-[0.98] transition-all block">
+          <p class="font-bold text-[11px] text-slate-500 uppercase flex items-center gap-1.5"><i data-lucide="mail" class="w-3.5 h-3.5 text-amber-600"></i> Owner's Email</p>
+          <p class="font-bold text-sm text-slate-900 mt-1 truncate">adrianaliman86@gmail.com</p>
+        </a>
+        <a href="mailto:amalimanservices@gmail.com" class="p-4 rounded-2xl bg-[#f8fafc] border border-slate-200/90 hover:border-teal-400 active:scale-[0.98] transition-all block">
+          <p class="font-bold text-[11px] text-slate-500 uppercase flex items-center gap-1.5"><i data-lucide="send" class="w-3.5 h-3.5 text-teal-600"></i> Office Inquiries</p>
+          <p class="font-bold text-sm text-slate-900 mt-1 truncate">amalimanservices@gmail.com</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVELY 1-LINER FOOTER -->
+  <footer class="bg-gradient-to-b from-brand-900 to-brand-950 text-slate-300 text-xs pt-8 safe-footer border-t-2 border-teal-500/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-center">
+      <div class="flex items-center gap-2.5">
+        <img src="assets/logo.jpg" alt="A.M. Aliman Logo" class="w-7 h-7 rounded-lg object-cover bg-white">
+        <span class="font-display font-extrabold text-base text-white tracking-tight">A.M. ALIMAN</span>
+        <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">24/7 Ready</span>
+      </div>
+      <p class="text-slate-400 text-[11px] whitespace-nowrap">© 2026 A.M. Aliman • DENR Accredited • <a href="privacy.html" class="underline hover:text-white">Privacy &amp; Terms</a></p>
+    </div>
+  </footer>
+
+  <!-- FUNNEL INTERACTIVITY SCRIPT -->
+  <script>
+    lucide.createIcons();
+
+    const mobileToggle = document.getElementById('mobileMenuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    function setDrawerOpen(open) {
+      if (!mobileDrawer) return;
+      mobileDrawer.classList.toggle('drawer-open', open);
+      if (mobileToggle) mobileToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (menuIconOpen) menuIconOpen.style.transform = open ? 'rotate(90deg) scale(0.9)' : 'rotate(0deg) scale(1)';
+    }
+    if (mobileToggle) {
+      mobileToggle.addEventListener('click', () => setDrawerOpen(!mobileDrawer.classList.contains('drawer-open')));
+    }
+    document.querySelectorAll('.mobile-item').forEach(el => el.addEventListener('click', () => setDrawerOpen(false)));
+
+    // Apple Liquid Glass Sliding Pill Navbar
+    const navPillRail = document.getElementById('navPillRail');
+    const navPillIndicator = document.getElementById('navPillIndicator');
+    const navPillLinks = document.querySelectorAll('[data-nav-pill]');
+    let activeNavLink = navPillLinks[0] || null;
+
+    function moveNavPill(linkEl) {
+      if (!navPillRail || !navPillIndicator || !linkEl) return;
+      const railRect = navPillRail.getBoundingClientRect();
+      const linkRect = linkEl.getBoundingClientRect();
+      if (railRect.width === 0) return;
+      navPillIndicator.style.width = linkRect.width + 'px';
+      navPillIndicator.style.transform = `translateX(${linkRect.left - railRect.left}px)`;
+      navPillIndicator.style.opacity = '1';
+      navPillLinks.forEach(a => a.classList.toggle('text-brand-900', a === linkEl));
+    }
+
+    if (navPillRail && navPillLinks.length) {
+      navPillLinks.forEach(link => {
+        link.addEventListener('mouseenter', () => moveNavPill(link));
+        link.addEventListener('click', () => { activeNavLink = link; moveNavPill(link); });
+      });
+      navPillRail.addEventListener('mouseleave', () => {
+        if (activeNavLink) moveNavPill(activeNavLink);
+      });
+      window.addEventListener('load', () => moveNavPill(activeNavLink));
+      window.addEventListener('resize', () => { if (activeNavLink) moveNavPill(activeNavLink); });
+    }
+
+    // Pill Dropdowns
+    function togglePillMenu(menuId) {
+      const target = document.getElementById(menuId);
+      const isHidden = target.classList.contains('hidden');
+      document.querySelectorAll('.pill-dropdown-panel').forEach(p => p.classList.add('hidden'));
+      if (isHidden) target.classList.remove('hidden');
+    }
+    function pickIntakePill(inputId, labelId, value, displayLabel, menuId) {
+      document.getElementById(inputId).value = value;
+      document.getElementById(labelId).textContent = displayLabel;
+      const menu = document.getElementById(menuId);
+      menu.querySelectorAll('.pill-option').forEach(opt => opt.classList.toggle('active-opt', opt.textContent.trim() === displayLabel));
+      menu.classList.add('hidden');
+    }
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.dropdown-wrapper')) document.querySelectorAll('.pill-dropdown-panel').forEach(p => p.classList.add('hidden'));
+    });
+
+    // Stage 3 Intake State
+    let intakeProp = 'Residential';
+    function setIntakeProperty(prop, btn) {
+      intakeProp = prop;
+      document.querySelectorAll('.intake-prop-btn').forEach(b => {
+        b.className = 'intake-prop-btn ios-spring py-2.5 px-3 rounded-xl font-bold text-xs bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1.5 active:scale-95';
+      });
+      btn.className = 'intake-prop-btn ios-spring active py-2.5 px-3 rounded-xl font-bold text-xs bg-brand-800 text-white glass-gloss flex items-center justify-center gap-1.5 active:scale-95';
+    }
+
+    // 60fps iOS Quintic Deceleration Scrolling (Respects Reduced Motion)
+    function smoothScrollTo(targetId) {
+      const el = document.getElementById(targetId);
+      if (!el) return;
+      const header = document.querySelector('header');
+      const nav = document.querySelector('nav');
+      const headerH = header ? header.getBoundingClientRect().height : 0;
+      const navH = nav ? nav.getBoundingClientRect().height : 0;
+      const offset = headerH + navH + 28;
+      const targetY = Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - offset);
+
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        window.scrollTo(0, targetY);
+        return;
+      }
+
+      const startY = window.pageYOffset;
+      const diff = targetY - startY;
+      const duration = 680;
+      let startTime = null;
+
+      function step(timestamp) {
+        if (!startTime) startTime = timestamp;
+        const elapsed = timestamp - startTime;
+        const t = Math.min(1, elapsed / duration);
+        // iOS-style easeOutQuart deceleration
+        const ease = 1 - Math.pow(1 - t, 4);
+        window.scrollTo(0, startY + diff * ease);
+        if (elapsed < duration) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+
+    // Intercept internal hash links to maintain the 28px navbar offset
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const hash = this.getAttribute('href');
+        if (hash === '#' || !hash.startsWith('#')) return;
+        const targetId = hash.slice(1);
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          smoothScrollTo(targetId);
+          setDrawerOpen(false);
+        }
+      });
+    });
+
+    function quickSelectService(val, label) {
+      document.getElementById('intakeService').value = val;
+      document.getElementById('labelIntakeService').textContent = label;
+      smoothScrollTo('stage-intake');
+    }
+
+    function goToCalendarStage() {
+      smoothScrollTo('stage-calendar');
+    }
+
+    // Stage 4 Direct Customizable Apple Liquid Glass Calendar & 3-Column Time Picker
+    const dateInput = document.getElementById('calendarDateInput');
+    const timeInput = document.getElementById('calendarTimeInput');
+    const todayDate = new Date();
+    const todayIso = new Date(todayDate.getTime() - todayDate.getTimezoneOffset() * 60000).toISOString().split('T')[0];
+
+    let selectedDateIso = todayIso;
+    let calViewYear = todayDate.getFullYear();
+    let calViewMonth = todayDate.getMonth();
+
+    function formatDisplayDate(isoStr) {
+      const d = new Date(isoStr + 'T00:00:00');
+      return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    }
+
+    function selectCalendarDate(isoStr) {
+      selectedDateIso = isoStr;
+      if (dateInput) dateInput.value = isoStr;
+      document.getElementById('labelCalendarDate').textContent = formatDisplayDate(isoStr);
+      const toggle = document.getElementById('sameDayToggle');
+      if (toggle) toggle.checked = (isoStr === todayIso);
+      renderCalendarGrid();
+      document.getElementById('menuCalendarDate')?.classList.add('hidden');
+    }
+
+    function selectTodayDate() {
+      calViewYear = todayDate.getFullYear();
+      calViewMonth = todayDate.getMonth();
+      selectCalendarDate(todayIso);
+    }
+
+    function shiftCalMonth(delta) {
+      calViewMonth += delta;
+      if (calViewMonth < 0) { calViewMonth = 11; calViewYear--; }
+      if (calViewMonth > 11) { calViewMonth = 0; calViewYear++; }
+      renderCalendarGrid();
+    }
+
+    function renderCalendarGrid() {
+      const grid = document.getElementById('calDaysGrid');
+      const monthLabel = document.getElementById('calMonthLabel');
+      if (!grid || !monthLabel) return;
+      const firstDay = new Date(calViewYear, calViewMonth, 1);
+      monthLabel.textContent = firstDay.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+
+      const startDow = firstDay.getDay();
+      const daysInMonth = new Date(calViewYear, calViewMonth + 1, 0).getDate();
+      let html = '';
+      for (let i = 0; i < startDow; i++) html += '<div></div>';
+
+      for (let day = 1; day <= daysInMonth; day++) {
+        const mStr = String(calViewMonth + 1).padStart(2, '0');
+        const dStr = String(day).padStart(2, '0');
+        const iso = `${calViewYear}-${mStr}-${dStr}`;
+        const isPast = iso < todayIso;
+        const isSel = iso === selectedDateIso;
+        const isToday = iso === todayIso;
+
+        if (isPast) {
+          html += `<span class="h-8 flex items-center justify-center text-white/25 select-none">${day}</span>`;
+        } else if (isSel) {
+          html += `<button type="button" onclick="selectCalendarDate('${iso}')" class="ios-spring h-8 w-8 mx-auto rounded-full bg-teal-500 text-slate-950 font-extrabold shadow-md flex items-center justify-center active:scale-90">${day}</button>`;
+        } else {
+          const ring = isToday ? ' ring-1 ring-white/40' : '';
+          html += `<button type="button" onclick="selectCalendarDate('${iso}')" class="ios-spring h-8 w-8 mx-auto rounded-full text-white hover:bg-white/15 font-medium flex items-center justify-center active:scale-90${ring}">${day}</button>`;
+        }
+      }
+      grid.innerHTML = html;
+    }
+
+    if (dateInput) {
+      dateInput.min = todayIso;
+      dateInput.value = todayIso;
+      document.getElementById('labelCalendarDate').textContent = formatDisplayDate(todayIso);
+    }
+    renderCalendarGrid();
+
+    // 3-Column Customizable Time Picker State (Hour 01-12, Min 00-59, AM/PM)
+    let selHour12 = 9;
+    let selMin = 0;
+    let selAmPm = 'AM';
+
+    function syncTimePicker() {
+      let h24 = selHour12 % 12;
+      if (selAmPm === 'PM') h24 += 12;
+      const val24 = `${String(h24).padStart(2, '0')}:${String(selMin).padStart(2, '0')}`;
+      if (timeInput) timeInput.value = val24;
+      document.getElementById('labelCalendarTime').textContent = `${selHour12}:${String(selMin).padStart(2, '0')} ${selAmPm}`;
+      renderTimeColumns();
+    }
+
+    function renderTimeColumns() {
+      const hCol = document.getElementById('timeHourCol');
+      const mCol = document.getElementById('timeMinCol');
+      const apCol = document.getElementById('timeAmPmCol');
+      if (!hCol || !mCol || !apCol) return;
+
+      let hHtml = '';
+      for (let h = 1; h <= 12; h++) {
+        const active = h === selHour12 ? 'bg-teal-500 text-slate-950 font-extrabold shadow-sm' : 'text-white/85 hover:bg-white/15 font-medium';
+        hHtml += `<button type="button" onclick="selHour12=${h};syncTimePicker()" class="ios-spring w-full py-1.5 rounded-lg text-xs ${active} active:scale-95">${String(h).padStart(2, '0')}</button>`;
+      }
+      hCol.innerHTML = hHtml;
+
+      let mHtml = '';
+      for (let m = 0; m < 60; m++) {
+        const active = m === selMin ? 'bg-teal-500 text-slate-950 font-extrabold shadow-sm' : 'text-white/85 hover:bg-white/15 font-medium';
+        mHtml += `<button type="button" onclick="selMin=${m};syncTimePicker()" class="ios-spring w-full py-1.5 rounded-lg text-xs ${active} active:scale-95">${String(m).padStart(2, '0')}</button>`;
+      }
+      mCol.innerHTML = mHtml;
+
+      apCol.innerHTML = ['AM', 'PM'].map(ap => {
+        const active = ap === selAmPm ? 'bg-teal-500 text-slate-950 font-extrabold shadow-sm' : 'text-white/85 hover:bg-white/15 font-medium';
+        return `<button type="button" onclick="selAmPm='${ap}';syncTimePicker()" class="ios-spring w-full py-2.5 rounded-lg text-xs ${active} active:scale-95">${ap}</button>`;
+      }).join('');
+    }
+    syncTimePicker();
+
+    function toggleSameDay(checkbox) {
+      if (checkbox.checked) {
+        selectTodayDate();
+      }
+    }
+
+    // Live Philippine Mobile Number formatting & input sanitization
+    const phoneInput = document.getElementById('custPhone');
+    if (phoneInput) {
+      phoneInput.addEventListener('input', function(e) {
+        let val = e.target.value.replace(/\D/g, '');
+        if (val.startsWith('63')) {
+          val = '0' + val.slice(2);
+        }
+        if (val.length > 11) val = val.slice(0, 11);
+
+        let formatted = val;
+        if (val.length > 4 && val.length <= 7) {
+          formatted = `${val.slice(0, 4)} ${val.slice(4)}`;
+        } else if (val.length > 7) {
+          formatted = `${val.slice(0, 4)} ${val.slice(4, 7)} ${val.slice(7)}`;
+        }
+        e.target.value = formatted;
+      });
+    }
+
+    // Paste your deployed Google Apps Script Web App URL here to enable auto-logging to Google Sheets + Email alerts
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxyu19G47Ptsab8SS9xotZ_PN0FXjcEyF5XU2sXh8BaKiCY4in6nl1sowwL8dv54PBRBA/exec';
+    let latestTicketText = '';
+    let isBookingSubmitting = false;
+    const rescheduleFromTicket = (new URLSearchParams(window.location.search).get('reschedule') || '').replace(/[^A-Za-z0-9\-]/g, '').slice(0, 24);
+    if (rescheduleFromTicket) {
+      const rb = document.getElementById('rescheduleBanner');
+      if (rb) {
+        rb.textContent = `Rescheduling Ticket #${rescheduleFromTicket} — Pick your new date & time`;
+        rb.classList.remove('hidden');
+      }
+      window.addEventListener('load', () => setTimeout(() => smoothScrollTo('stage-calendar'), 250));
+    }
+
+    // Stage 5 Lock & Confirm
+    function lockScheduleAndConfirm(e) {
+      e.preventDefault();
+      if (isBookingSubmitting) return;
+      const service = document.getElementById('intakeService').value;
+      const baseAddress = document.getElementById('intakeAddress').value.trim() || 'Metro Manila / CALABARZON';
+      const landmark = document.getElementById('intakeLandmark')?.value.trim() || '';
+      const truckAccess = document.getElementById('intakeTruckAccess')?.value.trim() || '';
+      const accessNote = truckAccess ? ` [${truckAccess}]` : '';
+      const address = (baseAddress + (landmark ? ` (Landmark: ${landmark})` : '') + accessNote).slice(0, 180);
+      const urgency = document.getElementById('intakeUrgency').value;
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const email = (document.getElementById('custEmail')?.value || '').trim();
+      const chosenDate = dateInput ? dateInput.value : todayIso;
+      const chosenTime = timeInput ? timeInput.value : 'ASAP';
+
+      const rawPhone = phone.replace(/\D/g, '');
+      if (rawPhone.length < 10 || rawPhone.length > 13) {
+        alert('Please enter a valid 11-digit Philippine mobile number (e.g. 09XX XXX XXXX).');
+        document.getElementById('custPhone').focus();
+        return;
+      }
+      if (!/^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$/.test(email)) {
+        alert('Please enter a valid email address to receive your booking confirmation.');
+        document.getElementById('custEmail')?.focus();
+        return;
+      }
+
+      isBookingSubmitting = true;
+      const submitBtn = document.getElementById('bookSubmitBtn');
+      if (submitBtn) submitBtn.disabled = true;
+
+      const ticketId = 'AMA-' + chosenDate.replace(/-/g, '').slice(4) + '-' + Math.floor(1000 + Math.random() * 9000);
+      const isSameDay = document.getElementById('sameDayToggle')?.checked;
+      const urgencyLabel = isSameDay ? `⚡ ${urgency} (Same-Day Priority)` : urgency;
+
+      document.getElementById('confirmHeadline').textContent = `Your Schedule is Locked in, ${name}!`;
+      document.getElementById('confirmSummaryText').textContent = `${intakeProp} • ${service} • ${chosenDate} at ${chosenTime} (${address})`;
+
+      // Populate live Dispatch Ticket Preview Card
+      document.getElementById('ticketIdBadge').textContent = `#${ticketId}`;
+      document.getElementById('tktName').textContent = name;
+      document.getElementById('tktPhone').textContent = phone;
+      document.getElementById('tktProp').textContent = intakeProp;
+      document.getElementById('tktService').textContent = service;
+      document.getElementById('tktAddress').textContent = address;
+      document.getElementById('tktUrgency').textContent = urgencyLabel;
+      document.getElementById('tktSchedule').textContent = `${chosenDate} @ ${chosenTime}`;
+      document.getElementById('dispatchTicketCard').classList.remove('hidden');
+
+      // Populate Signal-Yellow ETA / Arrival Window Card
+      const etaCard = document.getElementById('etaSignalCard');
+      if (etaCard) {
+        document.getElementById('etaTicketRef').textContent = `${isSameDay ? 'Urgent Dispatch' : 'Scheduled Slot'} • #${ticketId}`;
+        document.getElementById('etaMainText').textContent = isSameDay ? 'ETA: 30–60 min' : `Slot: ${formatDisplayDate(chosenDate)}`;
+        document.getElementById('etaBadgeText').textContent = isSameDay ? 'Today\nASAP' : chosenTime;
+        etaCard.classList.remove('hidden');
+      }
+
+      latestTicketText =
+        `🚨🎉 NEW BOOKING CONFIRMED! — A.M. ALIMAN DISPATCH 🚨\n\n` +
+        `🔥 URGENT DISPATCH TICKET #${ticketId} 🔥\n` +
+        `━━━━━━━━━━━━━━━━━━━━━━\n` +
+        `👤 Name: ${name}\n` +
+        `📱 Mobile: ${phone}\n` +
+        `🏠 Property: ${intakeProp}\n` +
+        `🛠️ Service: ${service}\n` +
+        `📍 Address: ${address}\n` +
+        `⚡ Urgency: ${urgencyLabel}\n` +
+        `📅 Schedule: ${chosenDate} @ ${chosenTime}\n` +
+        `━━━━━━━━━━━━━━━━━━━━━━\n` +
+        `✅ Please confirm truck dispatch. Thank you!`;
+
+      document.getElementById('confirmWaBtn').href = `https://wa.me/639551168000?text=${encodeURIComponent(latestTicketText)}`;
+      const cancelWaMsg = `📅 RESCHEDULE REQUEST — Ticket #${ticketId}\n👤 ${name} (${phone})\n📅 Current: ${chosenDate} @ ${chosenTime}`;
+      const cancelWaBtn = document.getElementById('confirmCancelWaBtn');
+      if (cancelWaBtn) cancelWaBtn.href = `https://wa.me/639551168000?text=${encodeURIComponent(cancelWaMsg)}`;
+
+      // Send automatically to Google Sheets + Owner/SMM/Business/Client Email via Google Apps Script
+      const statusEl = document.getElementById('dispatchStatusNote');
+      if (APPS_SCRIPT_URL) {
+        statusEl.textContent = 'Recording dispatch ticket & sending confirmation...';
+        fetch(APPS_SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            ticketId,
+            name,
+            phone,
+            email,
+            propertyType: intakeProp,
+            service,
+            address,
+            urgency: urgencyLabel,
+            date: chosenDate,
+            time: chosenTime,
+            rescheduleFrom: rescheduleFromTicket,
+            privacyAcceptedAt: new Date().toISOString(),
+            website: document.getElementById('hpWebsite')?.value || ''
+          })
+        })
+        .then(res => {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(data => {
+          if (data && data.status === 'ok') {
+            statusEl.textContent = `Ticket #${ticketId} recorded • Confirmation emailed & team notified`;
+          } else {
+            throw new Error(data && data.message ? data.message : 'Script error');
+          }
+        })
+        .catch(() => {
+          statusEl.textContent = `Ticket #${ticketId} ready • Tap WhatsApp or Call Hotline below`;
+        })
+        .finally(() => {
+          isBookingSubmitting = false;
+          if (submitBtn) submitBtn.disabled = false;
+        });
+      } else {
+        statusEl.textContent = `Ticket #${ticketId} ready • Tap WhatsApp or Call Hotline below`;
+        isBookingSubmitting = false;
+        if (submitBtn) submitBtn.disabled = false;
+      }
+
+      smoothScrollTo('stage-confirmation');
+    }
+
+    // Apple-style 24/7 Dispatch Hotline Modal Functions
+    function openHotlineModal() {
+      const modal = document.getElementById('hotlineCallModal');
+      const card = document.getElementById('hotlineModalCard');
+      if (modal && card) {
+        modal.classList.remove('opacity-0', 'pointer-events-none');
+        modal.classList.add('opacity-100', 'pointer-events-auto');
+        card.classList.remove('scale-95');
+        card.classList.add('scale-100');
+        if (window.lucide) lucide.createIcons();
+      }
+    }
+
+    function closeHotlineModal() {
+      const modal = document.getElementById('hotlineCallModal');
+      const card = document.getElementById('hotlineModalCard');
+      if (modal && card) {
+        modal.classList.remove('opacity-100', 'pointer-events-auto');
+        modal.classList.add('opacity-0', 'pointer-events-none');
+        card.classList.remove('scale-100');
+        card.classList.add('scale-95');
+      }
+    }
+
+    function copyHotlineNumber(num, btn) {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(num).then(() => {
+          const lbl = btn.querySelector('.copy-lbl');
+          if (lbl) {
+            lbl.textContent = 'Copied!';
+            setTimeout(() => { lbl.textContent = 'Copy'; }, 2000);
+          }
+        }).catch(() => {});
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeHotlineModal();
+    });
+  </script>
+
+  <!-- APPLE-STYLE 24/7 DISPATCH CALL POPUP MODAL -->
+  <div id="hotlineCallModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300" role="dialog" aria-modal="true" aria-labelledby="hotlineModalTitle" onclick="if(event.target===this)closeHotlineModal()">
+    <div class="relative w-full max-w-sm rounded-3xl bg-[#1c1c1e]/95 border border-white/15 backdrop-blur-2xl p-5 sm:p-6 text-white shadow-2xl transform scale-95 transition-all duration-300" id="hotlineModalCard">
+      <!-- Close button -->
+      <button type="button" onclick="closeHotlineModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 active:scale-90 flex items-center justify-center text-slate-300 hover:text-white transition-all" aria-label="Close dialog">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <!-- Header -->
+      <div class="flex items-center gap-3 mb-4 pr-8">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center text-white shadow-md flex-shrink-0 glass-gloss">
+          <i data-lucide="phone-call" class="w-5 h-5 text-white"></i>
+        </div>
+        <div>
+          <h3 id="hotlineModalTitle" class="text-base font-extrabold text-white leading-tight">24/7 Dispatch Hotline</h3>
+          <p class="text-[11px] text-slate-400 font-medium">A.M. Aliman Direct Emergency Lines</p>
+        </div>
+      </div>
+
+      <!-- Globe Hotline Box -->
+      <div class="bg-white/5 border border-white/10 rounded-2xl p-3.5 mb-3 text-center">
+        <p class="text-[10px] uppercase font-bold tracking-wider text-emerald-300 mb-0.5 flex items-center justify-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 live-pulse"></span>
+          <span>Primary Line &bull; Globe / WhatsApp</span>
+        </p>
+        <div class="flex items-center justify-center gap-2 mt-1">
+          <span class="text-2xl font-black text-white tracking-tight">0955-116-8000</span>
+          <button type="button" onclick="copyHotlineNumber('09551168000', this)" class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 active:scale-90 text-slate-300 hover:text-white transition-all text-xs flex items-center gap-1" title="Copy Number">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span class="copy-lbl text-[10px]">Copy</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Actions: 1-Tap Dialing Options -->
+      <div class="space-y-2.5">
+        <!-- Call Globe Button -->
+        <a href="tel:09551168000" class="ios-spring glass-gloss w-full py-3 px-4 rounded-full text-xs sm:text-sm font-bold bg-emerald-600/95 hover:bg-emerald-500 text-white active:scale-95 shadow-lg flex items-center justify-center gap-2 text-center transition-transform">
+          <i data-lucide="phone-call" class="w-4 h-4"></i>
+          <span>Call Globe (0955-116-8000)</span>
+        </a>
+
+        <!-- Call Smart Button -->
+        <a href="tel:09499777000" class="ios-spring glass-gloss w-full py-3 px-4 rounded-full text-xs sm:text-sm font-bold bg-slate-800 hover:bg-slate-700 text-white border border-white/10 active:scale-95 flex items-center justify-center gap-2 text-center transition-transform">
+          <i data-lucide="phone" class="w-4 h-4 text-teal-300"></i>
+          <span>Call Smart (0949-977-7000)</span>
+        </a>
+
+        <button type="button" onclick="closeHotlineModal()" class="w-full py-2 text-xs font-medium text-slate-400 hover:text-white transition-colors">
+          Cancel &bull; Dismiss
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

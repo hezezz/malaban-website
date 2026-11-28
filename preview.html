@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.M. Aliman Malabanan | Device Preview Studio (Mobile, Tablet, Desktop)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .device-screen {
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+    }
+    /* Mobile frame styling with exact iPhone 13 base dimensions (390px × 844px inner viewport) */
+    .frame-mobile {
+      width: 414px;
+      height: 886px;
+      border-radius: 44px;
+      border: 12px solid #1e293b;
+      padding-top: 28px;
+      padding-bottom: 14px;
+      background-color: #040d1a !important;
+      position: relative;
+    }
+    /* Tablet frame styling */
+    .frame-tablet {
+      width: 820px;
+      height: 960px;
+      border-radius: 32px;
+      border: 14px solid #1e293b;
+      padding-top: 12px;
+      background-color: #040d1a !important;
+      position: relative;
+    }
+    /* Desktop frame styling */
+    .frame-desktop {
+      width: 100%;
+      max-width: 1380px;
+      height: 880px;
+      border-radius: 16px;
+      border: 6px solid #334155;
+      position: relative;
+    }
+    /* Speaker notch for mobile sits cleanly inside the 28px safe-zone bezel */
+    .frame-mobile::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px;
+      height: 22px;
+      background: #1e293b;
+      border-bottom-left-radius: 14px;
+      border-bottom-right-radius: 14px;
+      z-index: 20;
+    }
+    /* Home indicator bar at bottom of mobile frame */
+    .frame-mobile::after {
+      content: '';
+      position: absolute;
+      bottom: 4px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 110px;
+      height: 4px;
+      background: #475569;
+      border-radius: 9999px;
+      z-index: 20;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col selection:bg-teal-500 selection:text-slate-950">
+
+  <!-- Top Controller Bar -->
+  <header class="bg-slate-900/90 backdrop-blur-md border-b border-slate-800 sticky top-0 z-50 px-4 py-3 shadow-md">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      
+      <!-- Logo & Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-teal-500 to-cyan-400 text-slate-950 flex items-center justify-center font-black">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h1 class="font-extrabold text-sm sm:text-base tracking-tight text-white flex items-center gap-2">
+            <span>A.M. Aliman Responsive Preview Studio</span>
+            <span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-teal-500/20 text-teal-300 border border-teal-500/30">Live Mockup</span>
+          </h1>
+          <p class="text-xs text-slate-400">Preview how your uncle's site looks across phone, tablet & full screen</p>
+        </div>
+      </div>
+
+      <!-- Viewport Device Switcher Buttons -->
+      <div class="flex items-center bg-slate-800/90 p-1.5 rounded-2xl border border-slate-700/80 gap-1.5">
+        
+        <!-- Mobile Button (Default active or quick tap) -->
+        <button id="btnMobile" onclick="setDevice('mobile')" class="device-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all text-slate-300 hover:text-white hover:bg-slate-700/60">
+          <i data-lucide="smartphone" class="w-4 h-4 text-emerald-400"></i>
+          <span>iPhone 13 (390 × 844)</span>
+        </button>
+
+        <!-- Tablet Button -->
+        <button id="btnTablet" onclick="setDevice('tablet')" class="device-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all text-slate-300 hover:text-white hover:bg-slate-700/60">
+          <i data-lucide="tablet" class="w-4 h-4 text-cyan-400"></i>
+          <span>Tablet (820px)</span>
+        </button>
+
+        <!-- Desktop Button -->
+        <button id="btnDesktop" onclick="setDevice('desktop')" class="device-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all text-slate-300 hover:text-white hover:bg-slate-700/60">
+          <i data-lucide="monitor" class="w-4 h-4 text-amber-400"></i>
+          <span>Desktop (Full)</span>
+        </button>
+
+        <!-- Side-by-Side Dual View -->
+        <button id="btnSplit" onclick="setDevice('split')" class="device-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all text-slate-300 hover:text-white hover:bg-slate-700/60">
+          <i data-lucide="columns-2" class="w-4 h-4 text-purple-400"></i>
+          <span>Mobile + Tablet Side-by-Side</span>
+        </button>
+      </div>
+
+      <!-- Page Switcher (Booking vs Past Work & Reviews) -->
+      <div class="flex items-center bg-slate-800/90 p-1 rounded-2xl border border-slate-700/80 gap-1">
+        <button id="btnPageHome" onclick="switchPreviewPage('index.html')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-teal-500 text-slate-950 shadow-sm">Booking Funnel</button>
+        <button id="btnPageProjects" onclick="switchPreviewPage('projects.html')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition-all text-slate-300 hover:text-white">Past Work &amp; Reviews</button>
+      </div>
+
+      <!-- External Quick Links -->
+      <div class="flex items-center gap-2">
+        <a id="directPageLink" href="/" target="_blank" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition-colors">
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          <span>Open Direct Page</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Viewport Stage -->
+  <main class="flex-1 p-4 sm:p-8 flex items-center justify-center overflow-auto bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:24px_24px]">
+    
+    <!-- Single Frame Container -->
+    <div id="singleFrameContainer" class="flex justify-center w-full">
+      <div id="deviceFrame" class="device-screen frame-mobile bg-white overflow-hidden shadow-2xl relative">
+        <iframe id="previewIframe" src="/" class="w-full h-full border-0 bg-white" title="Responsive Website Preview"></iframe>
+      </div>
+    </div>
+
+    <!-- Dual Split View Container (Mobile + Tablet together) -->
+    <div id="splitFrameContainer" class="hidden flex-wrap items-start justify-center gap-8 w-full max-w-7xl py-4">
+      
+      <!-- Mobile Column -->
+      <div class="flex flex-col items-center">
+        <div class="mb-3 px-3 py-1 rounded-full bg-slate-800 text-xs font-bold text-slate-300 flex items-center gap-2 border border-slate-700">
+          <i data-lucide="smartphone" class="w-3.5 h-3.5 text-emerald-400"></i>
+          <span>iPhone / Android Mobile View (390 × 844)</span>
+        </div>
+        <div class="device-screen frame-mobile bg-white overflow-hidden shadow-2xl">
+          <iframe src="/" class="w-full h-full border-0 bg-white" title="Mobile View"></iframe>
+        </div>
+      </div>
+
+      <!-- Tablet Column -->
+      <div class="flex flex-col items-center">
+        <div class="mb-3 px-3 py-1 rounded-full bg-slate-800 text-xs font-bold text-slate-300 flex items-center gap-2 border border-slate-700">
+          <i data-lucide="tablet" class="w-3.5 h-3.5 text-cyan-400"></i>
+          <span>iPad / Android Tablet View (820 × 960)</span>
+        </div>
+        <div class="device-screen frame-tablet bg-white overflow-hidden shadow-2xl">
+          <iframe src="/" class="w-full h-full border-0 bg-white" title="Tablet View"></iframe>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Bottom Tip Bar -->
+  <footer class="bg-slate-900 border-t border-slate-800 px-4 py-2.5 text-center text-xs text-slate-400">
+    <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-center gap-3">
+      <span class="inline-flex items-center gap-1.5 text-teal-400 font-semibold">
+        <i data-lucide="info" class="w-3.5 h-3.5"></i>
+        Interactive:
+      </span>
+      <span>You can scroll, click buttons, test the mobile menu, and try the booking form directly inside the device frames above.</span>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    function setDevice(device) {
+      const singleContainer = document.getElementById('singleFrameContainer');
+      const splitContainer = document.getElementById('splitFrameContainer');
+      const frame = document.getElementById('deviceFrame');
+
+      // Update button styles
+      document.querySelectorAll('.device-btn').forEach(btn => {
+        btn.classList.remove('bg-teal-500', 'text-slate-950', 'shadow-md');
+        btn.classList.add('text-slate-300');
+      });
+
+      if (device === 'split') {
+        singleContainer.classList.add('hidden');
+        splitContainer.classList.remove('hidden');
+        document.getElementById('btnSplit').classList.add('bg-teal-500', 'text-slate-950', 'shadow-md');
+        document.getElementById('btnSplit').classList.remove('text-slate-300');
+        return;
+      }
+
+      singleContainer.classList.remove('hidden');
+      splitContainer.classList.add('hidden');
+
+      frame.className = 'device-screen bg-white overflow-hidden shadow-2xl relative';
+
+      if (device === 'mobile') {
+        frame.classList.add('frame-mobile');
+        document.getElementById('btnMobile').classList.add('bg-teal-500', 'text-slate-950', 'shadow-md');
+        document.getElementById('btnMobile').classList.remove('text-slate-300');
+      } else if (device === 'tablet') {
+        frame.classList.add('frame-tablet');
+        document.getElementById('btnTablet').classList.add('bg-teal-500', 'text-slate-950', 'shadow-md');
+        document.getElementById('btnTablet').classList.remove('text-slate-300');
+      } else if (device === 'desktop') {
+        frame.classList.add('frame-desktop');
+        document.getElementById('btnDesktop').classList.add('bg-teal-500', 'text-slate-950', 'shadow-md');
+        document.getElementById('btnDesktop').classList.remove('text-slate-300');
+      }
+    }
+
+    let currentPreviewPage = 'index.html';
+    function switchPreviewPage(page) {
+      currentPreviewPage = page;
+      document.querySelectorAll('iframe').forEach(f => f.src = page);
+      document.getElementById('directPageLink').href = page === 'index.html' ? '/' : page;
+      if (page === 'index.html') {
+        document.getElementById('btnPageHome').className = 'px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-teal-500 text-slate-950 shadow-sm';
+        document.getElementById('btnPageProjects').className = 'px-3 py-1.5 rounded-xl text-xs font-bold transition-all text-slate-300 hover:text-white';
+      } else {
+        document.getElementById('btnPageHome').className = 'px-3 py-1.5 rounded-xl text-xs font-bold transition-all text-slate-300 hover:text-white';
+        document.getElementById('btnPageProjects').className = 'px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-teal-500 text-slate-950 shadow-sm';
+      }
+    }
+
+    // Initialize with Mobile active
+    setDevice('mobile');
+  </script>
+</body>
+</html>
