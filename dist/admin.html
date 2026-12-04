@@ -47,7 +47,9 @@
     body { font-family: 'Plus Jakarta Sans', sans-serif; }
     .tabular-nums { font-variant-numeric: tabular-nums; }
     .pdf-avoid-break { break-inside: avoid; page-break-inside: avoid; }
-    .doc-accent-bar { background: linear-gradient(90deg, #0b2545 0%, #0284c7 45%, #15803d 80%, #eab308 100%); }
+    .doc-top-rule { border-top: 3px solid #0b2545; border-bottom: 1px solid #d4af37; height: 6px; background: linear-gradient(90deg, #0b2545 0%, #0284c7 45%, #15803d 85%, #ca8a04 100%); opacity: 0.9; }
+    .doc-title-rule { width: 72px; height: 2px; margin: 6px auto 0; background: linear-gradient(90deg, #0b2545 0%, #15803d 65%, #ca8a04 100%); }
+    .pdf-export-mode { border: none !important; border-radius: 0 !important; box-shadow: none !important; }
     @media print {
       body { background: #ffffff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       header, .no-print, #adminGate, #panel-bookings, #panel-pastwork, #panel-copy { display: none !important; }
@@ -541,19 +543,19 @@ Work area turned over clean and safe</textarea>
               </div>
             </div>
 
-            <!-- Owner E-Signature Upload (Optional, Saved Locally) -->
+            <!-- Owner E-Signature (Built-in Default + Optional Custom PNG Upload) -->
             <div class="pt-3 border-t border-slate-200/80 space-y-2">
               <div class="flex items-center justify-between">
                 <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-800 cursor-pointer">
-                  <input id="bwShowSig" type="checkbox" checked class="bw-input rounded accent-brand-800"> Show Uploaded E-Signature
+                  <input id="bwShowSig" type="checkbox" checked class="bw-input rounded accent-brand-800"> Show Owner Signature
                 </label>
-                <button id="clearSigBtn" type="button" class="text-xs text-slate-500 hover:text-red-600 font-medium cursor-pointer">Remove</button>
+                <button id="clearSigBtn" type="button" class="text-xs text-slate-500 hover:text-brand-800 font-medium cursor-pointer">Reset Default</button>
               </div>
               <input id="bwSigInput" type="file" accept="image/png,image/jpeg,image/webp" class="w-full text-xs text-slate-600 file:mr-2 file:py-1.5 file:px-3 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-slate-100 file:text-brand-800 hover:file:bg-slate-200 cursor-pointer">
             </div>
           </div>
 
-          <!-- Right: 4 Paper Tabs + Separate Print & Save as PDF + Live Preview Sheet -->
+          <!-- Right: 4 Paper Tabs + Separate Print & Save as PDF + Formal Document Sheet -->
           <div class="lg:col-span-8 space-y-4 min-w-0">
             <div class="no-print flex flex-wrap items-center justify-between gap-2.5">
               <div class="flex flex-wrap gap-1.5" role="tablist" aria-label="Paperwork type">
@@ -574,39 +576,39 @@ Work area turned over clean and safe</textarea>
               </div>
             </div>
 
-            <div class="overflow-x-auto rounded-3xl">
-              <article id="paperworkSheet" class="relative overflow-hidden bg-white rounded-3xl shadow-sm border border-slate-200/80 min-w-[660px] text-brand-900">
-                <!-- Subtle Blue-Green-Yellow Top Accent Strip -->
-                <div class="doc-accent-bar h-1.5 w-full"></div>
+            <div class="overflow-x-auto">
+              <article id="paperworkSheet" class="relative overflow-hidden bg-white border border-slate-300 shadow-sm min-w-[680px] text-slate-900">
+                <!-- Subtle Formal Blue-Green-Gold Top Rule -->
+                <div class="doc-top-rule w-full"></div>
 
-                <!-- Subtle Watermark Using Our Own Logo (Never Covers Readable Text) -->
-                <img src="assets/favicon.png" alt="" aria-hidden="true" class="pointer-events-none select-none absolute -right-12 bottom-16 w-72 h-72 object-contain opacity-[0.06] z-0">
+                <!-- Subtle Watermark Using Our Own Logo (Behind Text Only) -->
+                <img src="assets/favicon.png" alt="" aria-hidden="true" class="pointer-events-none select-none absolute -right-10 bottom-14 w-64 h-64 object-contain opacity-[0.05] z-0">
 
-                <div class="relative z-10 p-7 sm:p-9 space-y-5">
-                  <!-- Original Modern Letterhead (Upper-Left Logo + Name + FB + Website) -->
-                  <header class="flex items-start justify-between gap-5 pb-4 border-b border-slate-200">
-                    <div class="flex items-start gap-3.5">
-                      <div class="w-14 h-14 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center shrink-0 p-1.5">
-                        <img src="assets/favicon.png" alt="A.M. Aliman Logo" class="w-full h-full object-contain">
-                      </div>
+                <div class="relative z-10 px-9 py-8 space-y-5">
+                  <!-- Formal Business Letterhead (No Email Temporarily) -->
+                  <header class="flex items-start justify-between gap-6 pb-4 border-b border-slate-300">
+                    <div class="flex items-start gap-3">
+                      <img src="assets/favicon.png" alt="A.M. Aliman Logo" class="w-12 h-12 object-contain shrink-0 mt-0.5">
                       <div class="space-y-0.5">
                         <h3 class="font-display text-lg font-extrabold text-brand-800 leading-tight">A.M Aliman Plumbing Services</h3>
                         <p class="text-xs font-semibold text-emerald-700">Including Hauling Hazardous Waste Services</p>
-                        <p class="text-[11px] text-slate-600 pt-0.5">
-                          <span class="font-semibold text-sky-700">Facebook:</span> A.M Aliman Siphoning and Plumbing Services
-                        </p>
-                        <p class="text-[11px] text-slate-600">
-                          <span class="font-semibold text-sky-700">Website:</span> https://amalimansiphoning.com
-                        </p>
+                        <div class="pt-1 text-[11px] text-slate-600 leading-snug space-y-0.5">
+                          <p><span class="font-semibold text-brand-800">Facebook:</span> A.M Aliman Siphoning and Plumbing Services</p>
+                          <p><span class="font-semibold text-brand-800">Website:</span> https://amalimansiphoning.com</p>
+                        </div>
                       </div>
                     </div>
 
-                    <div class="text-right text-[11px] text-slate-600 leading-relaxed max-w-[235px]">
-                      <p class="font-semibold text-brand-800">B10 L2 Hilltop Drive, Holiday Hills</p>
-                      <p>Brgy. San Antonio, San Pedro, Laguna</p>
-                      <p class="tabular-nums pt-0.5"><strong class="text-brand-800">Smart:</strong> 0949-977-7000</p>
-                      <p class="tabular-nums"><strong class="text-brand-800">Globe / Viber:</strong> 0955-116-8000</p>
-                      <p>amalimanservices@gmail.com</p>
+                    <div class="text-right text-[11px] text-slate-700 leading-snug max-w-[260px] space-y-1">
+                      <div>
+                        <p class="font-bold text-brand-800">Office Address</p>
+                        <p>B10 L2 Hilltop Drive, Holiday Hills</p>
+                        <p>Brgy. San Antonio, San Pedro, Laguna</p>
+                      </div>
+                      <div class="pt-0.5 tabular-nums">
+                        <p><span class="font-semibold text-brand-800">Smart:</span> 0949-977-7000</p>
+                        <p><span class="font-semibold text-brand-800">Globe / Viber:</span> 0955-116-8000</p>
+                      </div>
                     </div>
                   </header>
 
@@ -614,84 +616,87 @@ Work area turned over clean and safe</textarea>
                        DOC 1: QUOTATION
                        ================================================= -->
                   <div id="doc-quotation" class="doc-view space-y-4">
-                    <div class="flex items-end justify-between gap-4">
-                      <div class="space-y-0.5 text-xs">
-                        <p><span class="text-slate-500">Company Name:</span> <strong class="text-brand-900 v-company"></strong></p>
+                    <div class="flex items-start justify-between gap-6 text-xs leading-relaxed">
+                      <div class="space-y-0.5">
+                        <p><span class="text-slate-500">Company Name:</span> <strong class="text-slate-900 v-company"></strong></p>
                         <p><span class="text-slate-500">Location:</span> <span class="text-slate-800 v-location"></span></p>
-                        <p><span class="text-slate-500">Attention:</span> <strong class="text-brand-800 v-attention"></strong></p>
+                        <p><span class="text-slate-500">Attention:</span> <strong class="text-slate-900 v-attention"></strong></p>
                       </div>
-                      <div class="text-right shrink-0">
-                        <span class="inline-block px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-brand-800 font-display text-xs font-extrabold tracking-wider">QUOTATION</span>
-                        <p class="text-xs text-slate-600 tabular-nums mt-1.5"><strong>Date:</strong> <span class="v-date"></span></p>
-                      </div>
+                      <p class="shrink-0 tabular-nums text-slate-700"><strong class="text-brand-800">Date:</strong> <span class="v-date"></span></p>
                     </div>
 
-                    <div class="p-3 rounded-xl bg-slate-50 border-l-4 border-sky-600 text-xs space-y-1">
+                    <div class="text-center pt-1 pb-1">
+                      <h2 class="font-display text-lg font-extrabold tracking-[0.14em] text-brand-800">QUOTATION</h2>
+                      <div class="doc-title-rule"></div>
+                    </div>
+
+                    <div class="text-xs space-y-1.5 leading-relaxed">
                       <p class="font-bold text-brand-800">Re: <span class="v-project"></span></p>
-                      <p class="text-slate-600">Dear Ma'am &amp; Sir, we are pleased to submit for your kind consideration and approval our quotation for the services detailed below:</p>
+                      <p class="text-slate-700">Dear Ma'am &amp; Sir,<br>We are pleased to submit for your kind consideration and approval our quotation for the services detailed below:</p>
                     </div>
 
-                    <table class="w-full text-[11px] border-collapse">
+                    <table class="w-full text-[11px] border-collapse border border-slate-300">
                       <thead>
                         <tr class="bg-brand-800 text-white">
-                          <th class="py-2 px-2 text-center font-semibold rounded-tl-lg w-10">Item</th>
-                          <th class="py-2 px-2 text-left font-semibold">Service Description</th>
-                          <th class="py-2 px-2 text-left font-semibold">Location / Tank</th>
-                          <th class="py-2 px-2 text-center font-semibold w-10">Qty</th>
-                          <th class="py-2 px-2 text-center font-semibold w-12">Unit</th>
-                          <th class="py-2 px-2 text-left font-semibold">Unit Desc.</th>
-                          <th class="py-2 px-2 text-right font-semibold">Amount</th>
-                          <th class="py-2 px-2 text-right font-semibold rounded-tr-lg">Total</th>
+                          <th class="py-2 px-2 text-center font-semibold border-r border-brand-700 w-10">Item</th>
+                          <th class="py-2 px-2 text-left font-semibold border-r border-brand-700">Service Description</th>
+                          <th class="py-2 px-2 text-left font-semibold border-r border-brand-700">Location / Tank</th>
+                          <th class="py-2 px-2 text-center font-semibold border-r border-brand-700 w-10">Qty</th>
+                          <th class="py-2 px-2 text-center font-semibold border-r border-brand-700 w-12">Unit</th>
+                          <th class="py-2 px-2 text-left font-semibold border-r border-brand-700">Unit Desc.</th>
+                          <th class="py-2 px-2 text-right font-semibold border-r border-brand-700">Amount</th>
+                          <th class="py-2 px-2 text-right font-semibold">Total</th>
                         </tr>
                       </thead>
-                      <tbody id="quotePreviewBody" class="divide-y divide-slate-200 border-x border-b border-slate-200"></tbody>
+                      <tbody id="quotePreviewBody" class="divide-y divide-slate-200"></tbody>
                       <tfoot class="text-xs tabular-nums">
-                        <tr class="border-b border-slate-200 bg-slate-50/70">
-                          <td colspan="6" class="py-2 px-3 text-right font-semibold text-slate-600">Total</td>
-                          <td colspan="2" class="py-2 px-2 text-right font-bold text-brand-900 v-qSubtotal"></td>
+                        <tr class="border-t border-slate-300 bg-slate-50">
+                          <td colspan="6" class="py-2 px-3 text-right font-semibold text-slate-600 border-r border-slate-200">Total</td>
+                          <td colspan="2" class="py-2 px-2 text-right font-bold text-slate-900 v-qSubtotal"></td>
                         </tr>
-                        <tr class="border-b border-slate-200 bg-slate-50/70">
-                          <td id="qVatLabel" colspan="6" class="py-2 px-3 text-right font-semibold text-emerald-700">12% VAT</td>
+                        <tr class="border-t border-slate-200 bg-slate-50">
+                          <td id="qVatLabel" colspan="6" class="py-2 px-3 text-right font-semibold text-emerald-700 border-r border-slate-200">12% VAT</td>
                           <td colspan="2" class="py-2 px-2 text-right font-bold text-emerald-700 v-qVat"></td>
                         </tr>
-                        <tr class="bg-amber-50 border-y-2 border-amber-300">
-                          <td colspan="6" class="py-2.5 px-3 text-right font-extrabold text-brand-800">OVER-ALL TOTAL</td>
+                        <tr class="border-t-2 border-brand-800 bg-amber-50/70">
+                          <td colspan="6" class="py-2.5 px-3 text-right font-extrabold text-brand-800 border-r border-amber-200/80">OVER-ALL TOTAL</td>
                           <td colspan="2" class="py-2.5 px-2 text-right font-extrabold text-brand-900 text-sm v-qGrand"></td>
                         </tr>
                       </tfoot>
                     </table>
 
-                    <div id="qWarrantyBox" class="p-2.5 rounded-xl bg-amber-50/80 border border-amber-200 text-xs font-semibold text-amber-900">
+                    <p id="qWarrantyBox" class="text-xs font-semibold text-amber-800">
                       Note: <span class="v-qWarranty"></span>
-                    </div>
+                    </p>
 
-                    <div class="pdf-avoid-break text-[11px] text-slate-600 space-y-1 leading-relaxed">
+                    <div class="pdf-avoid-break text-[11px] text-slate-700 space-y-1 leading-relaxed pt-1">
                       <p class="font-bold text-brand-800 text-xs">Terms &amp; Conditions:</p>
-                      <ul class="list-disc pl-4 space-y-0.5">
-                        <li>This quotation is valid for <strong class="text-brand-900 v-qValidDays">30</strong> days from the date above.</li>
+                      <ul class="list-disc pl-5 space-y-0.5">
+                        <li>This quotation is valid for <strong class="text-slate-900 v-qValidDays">30</strong> days from the date above.</li>
                         <li>Prices may change without prior notice after the validity period.</li>
-                        <li>Payment terms (Cash / Cheque / Bank Transfer): <strong class="text-brand-900 v-qPayTerms"></strong></li>
+                        <li>Payment terms (Cash / Cheque / Bank Transfer): <strong class="text-slate-900 v-qPayTerms"></strong></li>
                         <li>Cancellation or scope changes must be confirmed in writing.</li>
                         <li>Billing statement will be issued upon completion; Official Receipt / Sales Invoice will be issued upon collection of payment.</li>
                       </ul>
-                      <p class="pt-1.5 italic text-slate-500">Thank you for considering our services. We look forward to working with you.</p>
+                      <p class="pt-2 text-slate-600">Thank you for considering our services. We look forward to working with you.</p>
                     </div>
 
-                    <div class="pdf-avoid-break grid grid-cols-2 gap-10 pt-5 text-xs">
+                    <div class="pdf-avoid-break grid grid-cols-2 gap-12 pt-6 text-xs">
                       <div>
-                        <p class="text-slate-500 font-semibold">ACKNOWLEDGE &amp; ACCEPTED BY:</p>
-                        <div class="mt-12 pt-2 border-t border-slate-400">
-                          <p class="font-semibold text-brand-900">Customer Signature</p>
+                        <p class="text-slate-600 font-semibold">ACKNOWLEDGE &amp; ACCEPTED BY:</p>
+                        <div class="h-16"></div>
+                        <div class="pt-2 border-t border-slate-400">
+                          <p class="font-semibold text-slate-900">Customer Signature</p>
                           <p class="text-[11px] text-slate-500">Signature Over Printed Name / Date</p>
                         </div>
                       </div>
                       <div>
-                        <p class="text-slate-500 font-semibold">Very Truly Yours,</p>
-                        <div class="h-11 flex items-end mt-1">
-                          <img class="v-sigImg hidden max-h-11 object-contain" alt="Owner signature">
+                        <p class="text-slate-600 font-semibold">Very Truly Yours,</p>
+                        <div class="h-16 flex items-end pb-3">
+                          <img class="v-sigImg max-h-11 object-contain" alt="Owner signature">
                         </div>
                         <div class="pt-2 border-t border-brand-800">
-                          <p class="font-bold text-brand-900">Adrian Aliman</p>
+                          <p class="font-bold text-slate-900">Adrian Aliman</p>
                           <p class="text-[11px] text-emerald-700 font-semibold">Owner</p>
                           <p class="text-[11px] text-slate-600">A.M Aliman Siphoning Services</p>
                         </div>
@@ -703,42 +708,41 @@ Work area turned over clean and safe</textarea>
                        DOC 2: ACCOMPLISHMENT REPORT
                        ================================================= -->
                   <div id="doc-accomplishment" class="doc-view hidden space-y-4">
-                    <div class="flex items-end justify-between gap-4">
-                      <div class="space-y-0.5 text-xs">
-                        <p><span class="text-slate-500">Project:</span> <strong class="text-brand-900 v-project"></strong></p>
-                        <p><span class="text-slate-500">Company Name:</span> <strong class="text-brand-900 v-company"></strong></p>
+                    <div class="flex items-start justify-between gap-6 text-xs leading-relaxed">
+                      <div class="space-y-0.5">
+                        <p><span class="text-slate-500">Project:</span> <strong class="text-slate-900 v-project"></strong></p>
+                        <p><span class="text-slate-500">Company Name:</span> <strong class="text-slate-900 v-company"></strong></p>
                         <p><span class="text-slate-500">Location:</span> <span class="text-slate-800 v-location"></span></p>
-                        <p><span class="text-slate-500">Attention:</span> <strong class="text-brand-800 v-attention"></strong></p>
+                        <p><span class="text-slate-500">Attention:</span> <strong class="text-slate-900 v-attention"></strong></p>
                       </div>
-                      <div class="text-right shrink-0">
-                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 font-display text-xs font-extrabold tracking-wider">ACCOMPLISHMENT REPORT</span>
-                        <p class="text-xs text-slate-600 tabular-nums mt-1.5"><strong>Date:</strong> <span class="v-date"></span></p>
-                      </div>
+                      <p class="shrink-0 tabular-nums text-slate-700"><strong class="text-brand-800">Date:</strong> <span class="v-date"></span></p>
                     </div>
 
-                    <!-- 1. Scope of Works Performed -->
+                    <div class="text-center pt-1 pb-1">
+                      <h2 class="font-display text-lg font-extrabold tracking-[0.12em] text-brand-800">ACCOMPLISHMENT REPORT</h2>
+                      <div class="doc-title-rule"></div>
+                    </div>
+
                     <div class="space-y-2 text-xs">
-                      <h4 class="font-display text-xs font-extrabold text-emerald-700 border-b border-emerald-100 pb-1">1. Scope of Works Performed</h4>
-                      <p class="text-slate-600">The following activities were completed in accordance with the approved scope of works and client instructions:</p>
+                      <h4 class="font-display text-xs font-extrabold text-emerald-700 border-b border-slate-200 pb-1">1. Scope of Works Performed</h4>
+                      <p class="text-slate-700">The following activities were completed in accordance with the approved scope of works and client instructions:</p>
                       <div id="accScopePreview" class="space-y-2 pl-2"></div>
                     </div>
 
-                    <!-- 2 & 3 Side-by-Side Clean Grid -->
-                    <div class="pdf-avoid-break grid grid-cols-2 gap-4 text-xs">
-                      <div class="p-3 rounded-xl bg-sky-50/50 border border-sky-100 space-y-1.5">
-                        <h4 class="font-display text-xs font-extrabold text-sky-800">2. Materials &amp; Equipment Utilized</h4>
-                        <ul id="accMaterialsPreview" class="space-y-0.5 text-[11px] text-slate-700"></ul>
+                    <div class="pdf-avoid-break grid grid-cols-2 gap-6 pt-1 text-xs">
+                      <div class="space-y-1.5">
+                        <h4 class="font-display text-xs font-extrabold text-emerald-700 border-b border-slate-200 pb-1">2. Materials &amp; Equipment Utilized</h4>
+                        <ul id="accMaterialsPreview" class="space-y-0.5 text-[11px] text-slate-700 pl-2"></ul>
                       </div>
-                      <div class="p-3 rounded-xl bg-emerald-50/50 border border-emerald-100 space-y-1.5">
-                        <h4 class="font-display text-xs font-extrabold text-emerald-800">3. Safety &amp; Environmental Compliance</h4>
-                        <ul id="accSafetyPreview" class="space-y-0.5 text-[11px] text-slate-700"></ul>
+                      <div class="space-y-1.5">
+                        <h4 class="font-display text-xs font-extrabold text-emerald-700 border-b border-slate-200 pb-1">3. Safety &amp; Environmental Compliance</h4>
+                        <ul id="accSafetyPreview" class="space-y-0.5 text-[11px] text-slate-700 pl-2"></ul>
                       </div>
                     </div>
 
-                    <!-- 4. Summary of Accomplishment -->
                     <div class="pdf-avoid-break space-y-1.5 text-xs">
-                      <h4 class="font-display text-xs font-extrabold text-emerald-700 border-b border-emerald-100 pb-1">4. Summary of Accomplishment</h4>
-                      <table class="w-full max-w-md text-xs border-collapse border border-slate-200 rounded-xl overflow-hidden">
+                      <h4 class="font-display text-xs font-extrabold text-emerald-700 border-b border-slate-200 pb-1">4. Summary of Accomplishment</h4>
+                      <table class="w-full max-w-md text-xs border-collapse border border-slate-300">
                         <thead>
                           <tr class="bg-brand-800 text-white text-[11px]">
                             <th class="py-1.5 px-3 text-left font-semibold">Item Description</th>
@@ -747,7 +751,7 @@ Work area turned over clean and safe</textarea>
                         </thead>
                         <tbody id="accSummaryBody" class="divide-y divide-slate-200 tabular-nums"></tbody>
                         <tfoot>
-                          <tr class="bg-amber-50 border-t-2 border-amber-300 font-bold text-brand-900 tabular-nums">
+                          <tr class="bg-amber-50/70 border-t-2 border-brand-800 font-bold text-slate-900 tabular-nums">
                             <td class="py-1.5 px-3">Overall Accomplishment</td>
                             <td id="accOverallPct" class="py-1.5 px-3 text-right text-emerald-700">100%</td>
                           </tr>
@@ -755,32 +759,31 @@ Work area turned over clean and safe</textarea>
                       </table>
                     </div>
 
-                    <!-- 5. Photo Documentation (Auto-Arranging Before & After Grids) -->
                     <div class="space-y-3 text-xs">
-                      <div class="flex items-center justify-between border-b border-emerald-100 pb-1">
+                      <div class="flex items-center justify-between border-b border-slate-200 pb-1">
                         <h4 class="font-display text-xs font-extrabold text-emerald-700">5. Photo Documentation</h4>
                         <span id="accPhotoLabelPreview" class="text-[11px] font-semibold text-brand-800"></span>
                       </div>
 
                       <div class="pdf-avoid-break space-y-1.5">
-                        <p class="text-[11px] font-bold text-sky-800 uppercase tracking-wide">Before</p>
+                        <p class="text-[11px] font-bold text-brand-800">Before</p>
                         <div id="accBeforeGrid" class="grid grid-cols-2 gap-2.5"></div>
                       </div>
 
                       <div class="pdf-avoid-break space-y-1.5">
-                        <p class="text-[11px] font-bold text-emerald-800 uppercase tracking-wide">After</p>
+                        <p class="text-[11px] font-bold text-emerald-800">After</p>
                         <div id="accAfterGrid" class="grid grid-cols-2 gap-2.5"></div>
                       </div>
                     </div>
 
-                    <div class="pdf-avoid-break pt-4 text-xs">
-                      <p class="text-slate-500 font-semibold">Prepared by:</p>
+                    <div class="pdf-avoid-break pt-5 text-xs">
+                      <p class="text-slate-600 font-semibold">Prepared by:</p>
                       <div class="w-60">
-                        <div class="h-11 flex items-end mt-1">
-                          <img class="v-sigImg hidden max-h-11 object-contain" alt="Owner signature">
+                        <div class="h-16 flex items-end pb-3">
+                          <img class="v-sigImg max-h-11 object-contain" alt="Owner signature">
                         </div>
                         <div class="pt-2 border-t border-brand-800">
-                          <p class="font-bold text-brand-900">Adrian Aliman</p>
+                          <p class="font-bold text-slate-900">Adrian Aliman</p>
                           <p class="text-[11px] text-emerald-700 font-semibold">Owner</p>
                           <p class="text-[11px] text-slate-600">A.M Aliman Siphoning Services</p>
                         </div>
@@ -791,68 +794,71 @@ Work area turned over clean and safe</textarea>
                   <!-- =================================================
                        DOC 3: ACKNOWLEDGEMENT RECEIPT
                        ================================================= -->
-                  <div id="doc-receipt" class="doc-view hidden space-y-4">
-                    <div class="flex items-end justify-between gap-4">
-                      <div class="space-y-0.5 text-xs">
-                        <p><span class="text-slate-500">Company Name:</span> <strong class="text-brand-900 v-company"></strong></p>
+                  <div id="doc-receipt" class="doc-view hidden space-y-3">
+                    <div class="flex items-start justify-between gap-6 text-xs leading-relaxed">
+                      <div class="space-y-0.5">
+                        <p><span class="text-slate-500">Company Name:</span> <strong class="text-slate-900 v-company"></strong></p>
                         <p><span class="text-slate-500">Location:</span> <span class="text-slate-800 v-location"></span></p>
-                        <p><span class="text-slate-500">Attention:</span> <strong class="text-brand-800 v-attention"></strong></p>
+                        <p><span class="text-slate-500">Attention:</span> <strong class="text-slate-900 v-attention"></strong></p>
                       </div>
-                      <div class="text-right shrink-0">
-                        <span class="inline-block px-3 py-1 rounded-full bg-amber-50 border border-amber-300 text-brand-800 font-display text-xs font-extrabold tracking-wider">ACKNOWLEDGEMENT RECEIPT</span>
-                        <p class="text-xs text-slate-600 tabular-nums mt-1.5"><strong>Date:</strong> <span class="v-date"></span></p>
-                      </div>
+                      <p class="shrink-0 tabular-nums text-slate-700"><strong class="text-brand-800">Date:</strong> <span class="v-date"></span></p>
                     </div>
 
-                    <div class="space-y-1.5">
+                    <div class="text-center pt-0.5 pb-0.5">
+                      <h2 class="font-display text-lg font-extrabold tracking-[0.12em] text-brand-800">ACKNOWLEDGEMENT RECEIPT</h2>
+                      <div class="doc-title-rule"></div>
+                    </div>
+
+                    <div class="space-y-1">
                       <p class="font-display text-xs font-extrabold text-emerald-700">RECEIVED FROM</p>
-                      <table class="w-full text-xs border-collapse border border-slate-200">
+                      <table class="w-full text-xs border-collapse border border-slate-300">
                         <tbody class="divide-y divide-slate-200">
-                          <tr><td class="p-2.5 w-2/5 font-semibold bg-sky-50/60 border-r border-slate-200 text-brand-800">Client / Company Name</td><td class="p-2.5 font-semibold v-company"></td></tr>
-                          <tr><td class="p-2.5 font-semibold bg-sky-50/60 border-r border-slate-200 text-brand-800">Authorized Representative</td><td class="p-2.5 v-recRep"></td></tr>
-                          <tr><td class="p-2.5 font-semibold bg-sky-50/60 border-r border-slate-200 text-brand-800">Project / Location</td><td class="p-2.5 v-location"></td></tr>
-                          <tr class="bg-amber-50/70"><td class="p-2.5 font-bold border-r border-slate-200 text-brand-800">Amount Received (₱)</td><td class="p-2.5 font-extrabold text-sm text-brand-900 tabular-nums v-recAmount"></td></tr>
-                          <tr><td class="p-2.5 font-semibold bg-sky-50/60 border-r border-slate-200 text-brand-800">Amount in Words</td><td class="p-2.5 italic text-slate-800 v-recWords"></td></tr>
-                          <tr><td class="p-2.5 font-semibold bg-sky-50/60 border-r border-slate-200 text-brand-800">Payment Method</td><td id="recMethodBoxes" class="p-2.5"></td></tr>
-                          <tr><td class="p-2.5 font-semibold bg-sky-50/60 border-r border-slate-200 text-brand-800">Reference / Check No.</td><td class="p-2.5 tabular-nums v-recRef"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 w-2/5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Client / Company Name</td><td class="py-1.5 px-2.5 font-semibold v-company"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Authorized Representative</td><td class="py-1.5 px-2.5 v-recRep"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Project / Location</td><td class="py-1.5 px-2.5 v-location"></td></tr>
+                          <tr class="bg-amber-50/70"><td class="py-1.5 px-2.5 font-bold border-r border-amber-200/80 text-brand-800">Amount Received (₱)</td><td class="py-1.5 px-2.5 font-extrabold text-sm text-slate-900 tabular-nums v-recAmount"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Amount in Words</td><td class="py-1.5 px-2.5 italic text-slate-800 v-recWords"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Payment Method</td><td id="recMethodBoxes" class="py-1.5 px-2.5"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Reference / Check No.</td><td class="py-1.5 px-2.5 tabular-nums v-recRef"></td></tr>
                         </tbody>
                       </table>
                     </div>
 
-                    <div class="space-y-1.5">
+                    <div class="space-y-1">
                       <p class="font-display text-xs font-extrabold text-emerald-700">PAYMENT DETAILS</p>
-                      <table class="w-full text-xs border-collapse border border-slate-200">
+                      <table class="w-full text-xs border-collapse border border-slate-300">
                         <tbody class="divide-y divide-slate-200">
-                          <tr><td class="p-2.5 w-2/5 font-semibold bg-emerald-50/50 border-r border-slate-200 text-brand-800">Payment For</td><td class="p-2.5 v-recFor"></td></tr>
-                          <tr><td class="p-2.5 font-semibold bg-emerald-50/50 border-r border-slate-200 text-brand-800">Quotation Reference</td><td class="p-2.5 v-recQtnRef"></td></tr>
-                          <tr><td class="p-2.5 font-semibold bg-emerald-50/50 border-r border-slate-200 text-brand-800">Total Quoted Amount</td><td class="p-2.5 tabular-nums v-recQuoted"></td></tr>
-                          <tr><td class="p-2.5 font-semibold bg-emerald-50/50 border-r border-slate-200 text-brand-800">Remaining Balance</td><td class="p-2.5 font-bold tabular-nums v-recBalance"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 w-2/5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Payment For</td><td class="py-1.5 px-2.5 v-recFor"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Quotation Reference</td><td class="py-1.5 px-2.5 v-recQtnRef"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Total Quoted Amount</td><td class="py-1.5 px-2.5 tabular-nums v-recQuoted"></td></tr>
+                          <tr><td class="py-1.5 px-2.5 font-semibold bg-slate-50 border-r border-slate-200 text-brand-800">Remaining Balance</td><td class="py-1.5 px-2.5 font-bold tabular-nums v-recBalance"></td></tr>
                         </tbody>
                       </table>
                     </div>
 
-                    <div class="pdf-avoid-break p-3 rounded-xl bg-amber-50 border-l-4 border-amber-400 text-[11px] text-amber-950 leading-relaxed">
+                    <p class="pdf-avoid-break pt-1.5 border-t border-slate-200 text-[11px] text-slate-600 text-center leading-relaxed">
                       This is to acknowledge receipt of the amount stated above as payment for the service described. This document records only the amount actually received. <strong>It is not a substitute for a BIR-registered Official Receipt or Sales Invoice where one is required.</strong>
-                    </div>
+                    </p>
 
                     <p class="text-center text-xs font-semibold text-emerald-700">Thank you for choosing A.M. Aliman Plumbing Services.</p>
 
-                    <div class="pdf-avoid-break grid grid-cols-2 gap-10 pt-3 text-xs">
+                    <div class="pdf-avoid-break grid grid-cols-2 gap-12 pt-2 text-xs">
                       <div>
-                        <p class="text-slate-500 font-semibold">Received by:</p>
-                        <div class="h-11 flex items-end mt-1">
-                          <img class="v-sigImg hidden max-h-11 object-contain" alt="Owner signature">
+                        <p class="text-slate-600 font-semibold">Received by:</p>
+                        <div class="h-14 flex items-end pb-2.5">
+                          <img class="v-sigImg max-h-10 object-contain" alt="Owner signature">
                         </div>
                         <div class="pt-2 border-t border-brand-800">
-                          <p class="font-bold text-brand-900">Adrian Aliman</p>
+                          <p class="font-bold text-slate-900">Adrian Aliman</p>
                           <p class="text-[11px] text-emerald-700 font-semibold">Owner</p>
                           <p class="text-[11px] text-slate-600">A.M Aliman Siphoning Services</p>
                         </div>
                       </div>
                       <div>
-                        <p class="text-slate-500 font-semibold">Paid / Conformed by:</p>
-                        <div class="mt-12 pt-2 border-t border-slate-400">
-                          <p class="font-semibold text-brand-900 v-recRep"></p>
+                        <p class="text-slate-600 font-semibold">Paid / Conformed by:</p>
+                        <div class="h-14"></div>
+                        <div class="pt-2 border-t border-slate-400">
+                          <p class="font-semibold text-slate-900 v-recRep"></p>
                           <p class="text-[11px] text-slate-500">Signature Over Printed Name / Date</p>
                         </div>
                       </div>
@@ -862,65 +868,73 @@ Work area turned over clean and safe</textarea>
                   <!-- =================================================
                        DOC 4: CERTIFICATE OF SIPHONING
                        ================================================= -->
-                  <div id="doc-certificate" class="doc-view hidden">
-                    <div class="p-7 sm:p-8 rounded-2xl border-2 border-brand-800/20 bg-gradient-to-b from-sky-50/30 via-white to-emerald-50/20 space-y-6">
-                      <div class="text-center space-y-2 pt-2">
-                        <p class="text-[11px] font-bold uppercase tracking-[0.25em] text-amber-600">Official Environmental Compliance Document</p>
-                        <h2 class="font-display text-3xl font-extrabold text-brand-800 tracking-wide">CERTIFICATE</h2>
-                        <p class="font-display text-lg font-bold text-emerald-700 tracking-wider">OF SIPHONING</p>
-                        <div class="w-24 h-1 mx-auto rounded-full doc-accent-bar"></div>
+                  <div id="doc-certificate" class="doc-view hidden space-y-6">
+                    <div class="flex items-start justify-between gap-6 text-xs leading-relaxed">
+                      <div class="space-y-0.5">
+                        <p><span class="text-slate-500">Company Name:</span> <strong class="text-slate-900 v-company"></strong></p>
+                        <p><span class="text-slate-500">Location:</span> <span class="text-slate-800 v-location"></span></p>
+                        <p><span class="text-slate-500">Attention:</span> <strong class="text-slate-900 v-attention"></strong></p>
                       </div>
+                      <p class="shrink-0 tabular-nums text-slate-700"><strong class="text-brand-800">Date:</strong> <span class="v-date"></span></p>
+                    </div>
 
-                      <div class="text-center space-y-2 pt-2">
-                        <p class="text-xs italic text-slate-600">This is to certify that</p>
-                        <p class="font-display text-xl font-extrabold text-brand-900 uppercase tracking-wide v-company"></p>
-                      </div>
+                    <div class="text-center pt-3 pb-2 space-y-1">
+                      <h2 class="font-display text-2xl font-extrabold tracking-[0.14em] text-brand-800">CERTIFICATE OF SIPHONING</h2>
+                      <div class="doc-title-rule"></div>
+                    </div>
 
-                      <div class="max-w-xl mx-auto text-center text-sm leading-relaxed text-slate-800 space-y-4">
-                        <p>
-                          This is to certify that <strong class="text-brand-900">A.M. ALIMAN PLUMBING SERVICES</strong>, a DENR Accredited Hazardous and Non-Hazardous Waste Transporter, conducted and completed <span class="v-certService"></span> at <strong class="text-brand-900 v-company"></strong> located at <strong class="text-brand-900 v-location"></strong> dated <strong class="text-brand-900 tabular-nums v-certDate"></strong>, with a total quantity of <strong class="text-emerald-800 v-certQty"></strong>.
-                        </p>
-                        <p class="text-xs text-slate-600 v-certPurpose"></p>
-                      </div>
+                    <div class="text-center space-y-2 pt-2">
+                      <p class="text-xs italic text-slate-600">This is to certify that</p>
+                      <p class="font-display text-xl font-extrabold text-slate-900 uppercase tracking-wide v-company"></p>
+                    </div>
 
-                      <div class="pdf-avoid-break pt-8 flex items-end justify-between gap-6 text-xs">
-                        <div class="w-60">
-                          <div class="h-12 flex items-end">
-                            <img class="v-sigImg hidden max-h-12 object-contain" alt="Owner signature">
-                          </div>
-                          <div class="pt-2 border-t border-brand-800">
-                            <p class="font-bold text-brand-900">Adrian Aliman</p>
-                            <p class="text-[11px] text-emerald-700 font-semibold">Owner</p>
-                            <p class="text-[11px] text-slate-600">A.M Aliman Siphoning Services</p>
-                          </div>
+                    <div class="max-w-xl mx-auto text-center text-sm leading-relaxed text-slate-800 space-y-4">
+                      <p>
+                        This is to certify that <strong class="text-slate-900">A.M. ALIMAN PLUMBING SERVICES</strong>, a DENR Accredited Hazardous and Non-Hazardous Waste Transporter, conducted and completed <span class="v-certService"></span> at <strong class="text-slate-900 v-company"></strong> located at <strong class="text-slate-900 v-location"></strong> dated <strong class="text-slate-900 tabular-nums v-certDate"></strong>, with a total quantity of <strong class="text-emerald-800 v-certQty"></strong>.
+                      </p>
+                      <p class="text-xs text-slate-700 leading-relaxed v-certPurpose"></p>
+                    </div>
+
+                    <div class="pdf-avoid-break pt-10 flex items-end justify-between gap-6 text-xs">
+                      <div class="w-60">
+                        <div class="h-16 flex items-end pb-3">
+                          <img class="v-sigImg max-h-11 object-contain" alt="Owner signature">
                         </div>
-                        <div class="text-right text-[11px] text-slate-500 tabular-nums">
-                          <p class="font-semibold text-brand-800">Date Issued</p>
-                          <p class="v-date"></p>
+                        <div class="pt-2 border-t border-brand-800">
+                          <p class="font-bold text-slate-900">Adrian Aliman</p>
+                          <p class="text-[11px] text-emerald-700 font-semibold">Owner</p>
+                          <p class="text-[11px] text-slate-600">A.M Aliman Siphoning Services</p>
                         </div>
+                      </div>
+                      <div class="text-right text-[11px] text-slate-500 tabular-nums">
+                        <p class="font-semibold text-brand-800">Date Issued</p>
+                        <p class="v-date"></p>
                       </div>
                     </div>
                   </div>
 
-                  <!-- Shared Subtle Brand Footer -->
-                  <footer class="pdf-avoid-break pt-4 mt-4 border-t border-slate-200 text-center space-y-0.5">
+                  <!-- Shared Formal Brand Footer -->
+                  <footer class="pdf-avoid-break pt-4 mt-4 border-t border-slate-300 text-center space-y-0.5">
                     <p class="text-[10px] font-extrabold tracking-[0.18em] text-brand-800">RELIABLE &nbsp;|&nbsp; PROFESSIONAL &nbsp;|&nbsp; SAFE &nbsp;|&nbsp; EFFICIENT</p>
-                    <p class="text-[10px] text-sky-800">Quality you can trust &bull; Skilled and experienced team &bull; Safety is our priority &bull; Fast and effective solutions</p>
+                    <p class="text-[10px] text-slate-600">Quality you can trust &bull; Skilled and experienced team &bull; Safety is our priority &bull; Fast and effective solutions</p>
                   </footer>
                 </div>
               </article>
             </div>
 
             <!-- Bottom Quick Action Bar (Save as PDF & Print Always Accessible on Long Reports) -->
-            <div class="no-print flex items-center justify-end gap-2">
-              <button type="button" data-action="print" class="px-3.5 py-2 rounded-full border border-slate-300 bg-white hover:bg-slate-50 text-brand-800 text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer">
-                <i data-lucide="printer" class="w-3.5 h-3.5"></i>
-                <span>Print</span>
-              </button>
-              <button type="button" data-action="pdf" class="px-4 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer">
-                <i data-lucide="download" class="w-3.5 h-3.5"></i>
-                <span>Save as PDF</span>
-              </button>
+            <div class="no-print flex flex-wrap items-center justify-between gap-2">
+              <span id="pdfSaveStatus" class="text-xs font-semibold text-emerald-700 opacity-0 transition-opacity"></span>
+              <div class="flex items-center gap-2 ml-auto">
+                <button type="button" data-action="print" class="px-3.5 py-2 rounded-full border border-slate-300 bg-white hover:bg-slate-50 text-brand-800 text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer">
+                  <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+                  <span>Print</span>
+                </button>
+                <button type="button" data-action="pdf" class="px-4 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer">
+                  <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                  <span>Save as PDF</span>
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -1498,15 +1512,17 @@ Work area turned over clean and safe</textarea>
         syncPaperwork();
       });
 
-      // Owner E-Signature Upload (Optional)
+      // Owner E-Signature (Exact Transparent PNG + Optional Custom PNG Upload)
       var BLANK_IMG = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+      var DEFAULT_OWNER_SIG = 'assets/owner-signature.png';
       function applySignaturePreview() {
-        var dataUrl = '';
-        try { dataUrl = localStorage.getItem(SIG_STORAGE_KEY) || ''; } catch (e) {}
-        var show = document.getElementById('bwShowSig').checked && !!dataUrl;
+        var customUrl = '';
+        try { customUrl = localStorage.getItem(SIG_STORAGE_KEY) || ''; } catch (e) {}
+        var show = document.getElementById('bwShowSig').checked;
+        var activeSig = customUrl || DEFAULT_OWNER_SIG;
         document.querySelectorAll('#paperworkSheet .v-sigImg').forEach(function (img) {
           if (show) {
-            img.src = dataUrl;
+            img.src = activeSig;
             img.removeAttribute('data-html2canvas-ignore');
             img.classList.remove('hidden');
           } else {
@@ -1582,13 +1598,13 @@ Work area turned over clean and safe</textarea>
             qSub += lineTotal;
             return (
               '<tr>' +
-                '<td class="py-2 px-2 text-center font-semibold text-slate-600 tabular-nums">' + (i + 1) + '</td>' +
-                '<td class="py-2 px-2 font-medium text-brand-900">' + esc(row.desc || '-') + '</td>' +
-                '<td class="py-2 px-2 text-slate-700">' + esc(row.loc || '-') + '</td>' +
-                '<td class="py-2 px-2 text-center tabular-nums">' + esc(row.qty || '-') + '</td>' +
-                '<td class="py-2 px-2 text-center">' + esc(row.unit || '-') + '</td>' +
-                '<td class="py-2 px-2 text-slate-600">' + esc(row.unitDesc || '-') + '</td>' +
-                '<td class="py-2 px-2 text-right tabular-nums">' + phpFmt(amt) + '</td>' +
+                '<td class="py-2 px-2 text-center font-semibold text-slate-600 tabular-nums border-r border-slate-200">' + (i + 1) + '</td>' +
+                '<td class="py-2 px-2 font-medium text-slate-900 border-r border-slate-200">' + esc(row.desc || '-') + '</td>' +
+                '<td class="py-2 px-2 text-slate-700 border-r border-slate-200">' + esc(row.loc || '-') + '</td>' +
+                '<td class="py-2 px-2 text-center tabular-nums border-r border-slate-200">' + esc(row.qty || '-') + '</td>' +
+                '<td class="py-2 px-2 text-center border-r border-slate-200">' + esc(row.unit || '-') + '</td>' +
+                '<td class="py-2 px-2 text-slate-600 border-r border-slate-200">' + esc(row.unitDesc || '-') + '</td>' +
+                '<td class="py-2 px-2 text-right tabular-nums border-r border-slate-200">' + phpFmt(amt) + '</td>' +
                 '<td class="py-2 px-2 text-right font-semibold tabular-nums">' + phpFmt(lineTotal) + '</td>' +
               '</tr>'
             );
@@ -1702,39 +1718,102 @@ Work area turned over clean and safe</textarea>
         });
       });
 
+      function showPdfToast(msg) {
+        var el = document.getElementById('pdfSaveStatus');
+        if (!el) return;
+        el.textContent = msg;
+        el.style.opacity = '1';
+        clearTimeout(showPdfToast._t);
+        showPdfToast._t = setTimeout(function () { el.style.opacity = '0'; }, 4500);
+      }
+
       function triggerPdfDownload(btn) {
         var sheet = document.getElementById('paperworkSheet');
         if (!window.html2pdf || !sheet) {
           window.print();
           return;
         }
-        var docLabels = {
+        var docSuffixes = {
           quotation: 'Quotation',
-          accomplishment: 'Accomplishment-Report',
-          receipt: 'Acknowledgement-Receipt',
-          certificate: 'Certificate-of-Siphoning'
+          accomplishment: 'Accomplishment Report',
+          receipt: 'Acknowledgment Receipt',
+          certificate: 'Certificate of Siphoning'
         };
-        var client = (document.getElementById('bwCompany').value || 'Client').replace(/[^A-Za-z0-9\-]+/g, '-').replace(/^-|-$/g, '').slice(0, 32);
-        var filename = (docLabels[activeDoc] || 'Document') + '_' + client + '.pdf';
+        var clientClean = String(document.getElementById('bwCompany').value || 'Client')
+          .replace(/[\\/:*?"<>|]/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim()
+          .slice(0, 90);
+        var filename = clientClean + ' ' + (docSuffixes[activeDoc] || 'Document') + '.pdf';
         var labelSpan = btn ? btn.querySelector('span') : null;
         var prevLabel = labelSpan ? labelSpan.textContent : 'Save as PDF';
+        var prevScrollX = window.scrollX || 0;
+        var prevScrollY = window.scrollY || 0;
+
         if (btn) btn.disabled = true;
         if (labelSpan) labelSpan.textContent = 'Saving…';
 
-        window.html2pdf().set({
-          margin: 8,
-          filename: filename,
-          image: { type: 'jpeg', quality: 0.96 },
-          html2canvas: { scale: 2, useCORS: true, backgroundColor: '#ffffff' },
-          jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
-          pagebreak: { mode: ['css', 'legacy'] }
-        }).from(sheet).save().then(function () {
+        // Reset scroll to (0,0) and strip preview card chrome so every PDF aligns flush at top of Page 1
+        window.scrollTo(0, 0);
+        sheet.classList.add('pdf-export-mode');
+
+        function cleanup() {
+          sheet.classList.remove('pdf-export-mode');
+          window.scrollTo(prevScrollX, prevScrollY);
           if (btn) btn.disabled = false;
           if (labelSpan) labelSpan.textContent = prevLabel;
-        }).catch(function () {
-          if (btn) btn.disabled = false;
-          if (labelSpan) labelSpan.textContent = prevLabel;
-          window.print();
+        }
+
+        function browserDownloadBlob(blob) {
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+        }
+
+        requestAnimationFrame(function () {
+          var worker = window.html2pdf().set({
+            margin: [6, 6, 6, 6],
+            filename: filename,
+            image: { type: 'jpeg', quality: 0.96 },
+            html2canvas: { scale: 2, useCORS: true, backgroundColor: '#ffffff', scrollX: 0, scrollY: 0 },
+            jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
+            pagebreak: { mode: ['css', 'legacy'] }
+          }).from(sheet);
+
+          if (isLocal) {
+            worker.outputPdf('blob').then(function (blob) {
+              return fetch('/api/local/save-pdf', {
+                method: 'POST',
+                headers: {
+                  'Content-Type': 'application/pdf',
+                  'X-Doc-Type': activeDoc,
+                  'X-File-Name': encodeURIComponent(filename)
+                },
+                body: blob
+              }).then(function (r) { return r.json(); }).then(function (res) {
+                if (res && res.ok) {
+                  showPdfToast('Saved to A.M Aliman Docs\\' + res.folder + '\\' + res.filename);
+                } else {
+                  browserDownloadBlob(blob);
+                }
+              }).catch(function () {
+                browserDownloadBlob(blob);
+              });
+            }).then(cleanup).catch(function () {
+              cleanup();
+              window.print();
+            });
+          } else {
+            worker.save().then(cleanup).catch(function () {
+              cleanup();
+              window.print();
+            });
+          }
         });
       }
 
