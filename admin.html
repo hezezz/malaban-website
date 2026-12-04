@@ -1809,7 +1809,10 @@ Work area turned over clean and safe</textarea>
               window.print();
             });
           } else {
-            worker.save().then(cleanup).catch(function () {
+            worker.outputPdf('blob').then(function (blob) {
+              browserDownloadBlob(blob);
+              showPdfToast('Downloaded ' + filename);
+            }).then(cleanup).catch(function () {
               cleanup();
               window.print();
             });
@@ -1825,6 +1828,10 @@ Work area turned over clean and safe</textarea>
       document.querySelectorAll('[data-action="pdf"]').forEach(function (b) {
         b.addEventListener('click', function () { triggerPdfDownload(this); });
       });
+      if (!isLocal) {
+        document.getElementById('printPaperworkBtn').classList.add('hidden');
+        document.querySelectorAll('[data-action="print"]').forEach(function (b) { b.classList.add('hidden'); });
+      }
 
       renderQuoteRowsEditor();
       renderPhotoThumbs(beforePhotos, 'beforeThumbs', 'before');
