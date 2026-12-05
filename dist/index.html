@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>A.M. Aliman | Pozo Negro Cleaning &amp; Septic Tank Siphoning</title>
-  <meta name="description" content="24/7 Emergency Malabanan Pozo Negro Cleaning, Septic Tank Siphoning, Declogging, and DENR Hazardous Waste Hauling across Metro Manila & CALABARZON.">
+  <meta name="description" content="24/7 Emergency Malabanan Pozo Negro Cleaning, Septic Tank Siphoning, Declogging, and Hazardous Waste Hauling across Metro Manila & CALABARZON.">
   <link rel="icon" href="assets/favicon.png" type="image/png">
 
   <!-- Local Business Schema.org JSON-LD -->
@@ -35,12 +35,6 @@
       { "@type": "AdministrativeArea", "name": "Batangas" },
       { "@type": "AdministrativeArea", "name": "Rizal" }
     ],
-    "hasCredential": [
-      {
-        "@type": "EducationalOccupationalCredential",
-        "name": "DENR Waste Hauling Accreditation"
-      }
-    ],
     "serviceType": [
       "Septic Tank Siphoning",
       "Pozo Negro Cleaning",
@@ -57,6 +51,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
   <script src="https://unpkg.com/lucide@latest"></script>
 
   <script>
@@ -489,7 +484,7 @@
 
         <!-- hand-written notes -->
         <div class="hidden sm:block absolute left-[38%] -top-6 text-center pointer-events-none" aria-hidden="true">
-          <span class="hand text-2xl text-brand-700 -rotate-2 inline-block">DENR-accredited hauling</span>
+          <span class="hand text-2xl text-brand-700 -rotate-2 inline-block">safe hazardous hauling</span>
           <svg viewBox="0 0 60 50" class="w-10 h-9 mx-auto -mt-0.5 text-brand-700/60"><path d="M30 4 C 22 18, 24 32, 30 46 M22 38 L30 46 L37 37" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
         <div class="hidden sm:block absolute right-4 -bottom-2 text-right pointer-events-none" aria-hidden="true">
@@ -545,10 +540,10 @@
           <span class="mt-1 text-xs sm:text-sm text-slate-500 flex-1">New pipeline installation and leak repair.</span>
           <span class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-brand-700">Book <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
         </button>
-        <button type="button" onclick="quickSelectService('Hazardous / Chemical Waste Hauling', 'Hazardous Waste Hauling (DENR)')" class="tile tile-left tile-link w-full h-full">
+        <button type="button" onclick="quickSelectService('Hazardous / Chemical Waste Hauling', 'Hazardous Waste Hauling')" class="tile tile-left tile-link w-full h-full">
           <span class="keycap"><i data-lucide="biohazard" class="w-6 h-6"></i></span>
           <span class="mt-4 font-semibold text-sm sm:text-base text-slate-900">Hazardous waste hauling</span>
-          <span class="mt-1 text-xs sm:text-sm text-slate-500 flex-1">DENR-accredited toxic and corrosive waste hauling, with COT.</span>
+          <span class="mt-1 text-xs sm:text-sm text-slate-500 flex-1">Toxic and corrosive waste hauling, with COT.</span>
           <span class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-brand-700">Book <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
         </button>
         <a href="projects.html" class="tile tile-left tile-link w-full h-full">
@@ -671,7 +666,7 @@
               <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Manual Septic Vault Cleaning & Sludge', 'Hard Sludge Manual Cleaning', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Hard Sludge Manual Cleaning</span></span><i data-lucide="shovel" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
               <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Re-piping / Pipeline Repair', 'Re-piping / Pipeline Repair', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Re-piping / Pipeline Repair</span></span><i data-lucide="wrench" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
               <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Grease Trap Cleaning (Commercial)', 'Grease Trap Cleaning', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Grease Trap Cleaning</span></span><i data-lucide="drum" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
-              <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Hazardous / Chemical Waste Hauling', 'Hazardous Waste Hauling (DENR)', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Hazardous Waste Hauling (DENR)</span></span><i data-lucide="biohazard" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
+              <button type="button" onclick="pickIntakePill('intakeService', 'labelIntakeService', 'Hazardous / Chemical Waste Hauling', 'Hazardous Waste Hauling', 'menuIntakeService')" class="pill-option"><span class="flex items-center gap-2.5"><i data-lucide="check" class="w-4 h-4 opt-check text-white"></i><span>Hazardous Waste Hauling</span></span><i data-lucide="biohazard" class="w-4 h-4 text-white/80 flex-shrink-0"></i></button>
             </div>
           </div>
 
@@ -840,6 +835,9 @@
             <input type="checkbox" id="privacyConsent" required class="mt-0.5 w-4 h-4 rounded border-slate-300 text-teal-600 focus:ring-teal-500 flex-shrink-0">
             <span>I consent to A.M. Aliman collecting my booking details solely for service dispatch per the <a href="privacy.html" class="text-slate-900 font-medium underline">Privacy Policy &amp; Terms</a> (RA 10173).</span>
           </label>
+
+          <!-- Cloudflare Turnstile (bot check; token verified server-side) -->
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAGhAa0mXdImIGUtV" data-theme="light" data-size="flexible"></div>
 
           <!-- Big BOOK DISPATCH TRUCK Button -->
           <button id="bookSubmitBtn" type="submit" class="thumb-btn w-full py-3 px-6 rounded-full font-semibold text-sm bg-brand-800 hover:bg-brand-900 text-white active:scale-[0.98] transition-all flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed">
@@ -1014,7 +1012,7 @@ ASAP</span>
         <img src="assets/logo.jpg" alt="A.M. Aliman Logo" class="w-7 h-7 rounded-lg object-cover bg-white">
         <span class="font-display font-extrabold text-base text-white tracking-tight">A.M. Aliman</span>
       </div>
-      <p class="text-[11px]">&copy; 2026 A.M. Aliman &middot; DENR accredited &middot; <a href="privacy.html" class="underline hover:text-white">Privacy &amp; terms</a></p>
+      <p class="text-[11px]">&copy; 2026 A.M. Aliman &middot; <a href="privacy.html" class="underline hover:text-white">Privacy &amp; terms</a></p>
     </div>
   </footer>
 
@@ -1406,7 +1404,8 @@ ASAP</span>
             time: chosenTime,
             rescheduleFrom: rescheduleFromTicket,
             privacyAcceptedAt: new Date().toISOString(),
-            website: document.getElementById('hpWebsite')?.value || ''
+            website: document.getElementById('hpWebsite')?.value || '',
+            turnstileToken: document.querySelector('[name="cf-turnstile-response"]')?.value || ''
           })
         })
         .then(res => {
