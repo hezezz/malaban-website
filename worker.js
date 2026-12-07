@@ -8,9 +8,13 @@ export default {
     const path = url.pathname.toLowerCase();
 
     if (host === 'ops.amalimansiphoning.com') {
+      if (path === '/ops' || path === '/ops/' || path === '/ops/index.html' || path === '/admin' || path === '/admin.html') {
+        return Response.redirect(`${url.origin}/`, 302);
+      }
       const targetUrl = new URL(request.url);
-      if (path === '/' || path === '/index.html' || path === '/admin' || path === '/admin.html') {
-        targetUrl.pathname = '/ops/index.html';
+      if (path === '/' || path === '/index.html') {
+        // Fetch '/ops/' (not '/ops/index.html') so Cloudflare Assets returns 200 directly without a 307 redirect
+        targetUrl.pathname = '/ops/';
       } else if (path === '/assets/dist/admin-app.js') {
         targetUrl.pathname = '/ops/admin-app.js';
       } else if (!path.startsWith('/assets/')) {
