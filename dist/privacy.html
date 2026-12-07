@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/lucide@0.546.0/dist/umd/lucide.min.js"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -56,7 +56,7 @@
 </head>
 <body class="bg-paper text-slate-800 font-sans antialiased">
 
-  <nav class="bg-white/90 backdrop-blur-xl sticky top-0 z-40 border-b border-slate-200 safe-top-header">
+  <nav class="bg-white sticky top-0 z-50 border-b border-slate-200 shadow-sm safe-top-header">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
       <a href="index.html" class="flex items-center gap-2 flex-shrink-0">
         <img src="assets/logo.jpg" alt="A.M. Aliman Logo" class="w-9 h-9 rounded-xl object-cover bg-white shadow-sm border border-slate-200/80">
@@ -77,37 +77,42 @@
       <span data-anim class="keycap keycap-lg"><i data-lucide="shield-check" class="w-7 h-7"></i></span>
       <h1 data-anim class="mt-5 font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-brand-900">Privacy Policy, Terms &amp; Client Protection</h1>
       <p data-anim class="hand text-2xl text-brand-700 mt-2 -rotate-1">simple and fair</p>
-      <p data-anim class="text-xs sm:text-sm text-slate-500 mt-2">Effective Date: November 2026 • Compliant with Philippine Data Privacy Act of 2012 (RA 10173)</p>
+      <p data-anim class="text-xs sm:text-sm text-slate-500 mt-2">Effective Date: December 2026 • Compliant with Philippine Data Privacy Act of 2012 (RA 10173)</p>
     </div>
 
     <section class="card sm:p-8 space-y-4 text-sm sm:text-base text-slate-700 leading-relaxed">
       <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900">1. Privacy Policy &amp; Data Collection (RA 10173)</h2>
-      <p><strong>A.M. Aliman Siphoning &amp; Plumbing Services</strong> collects only the minimum information strictly necessary to dispatch a service truck: your <strong>Name, Mobile Number, Barangay/City Address, Service Type, and Preferred Schedule</strong>.</p>
+      <p><strong>A.M. Aliman Siphoning &amp; Plumbing Services</strong> collects only the minimum information strictly necessary to dispatch a service truck: your <strong>Name, Mobile Number, Email Address, Barangay/City Address, Service Type, and Preferred Schedule</strong>.</p>
       <ul class="list-disc pl-5 space-y-1">
         <li>We do <strong>not</strong> sell, rent, or share your contact details with third-party marketers.</li>
         <li>We do <strong>not</strong> collect payment card numbers or sensitive government IDs on this website.</li>
-        <li>Booking records are used solely for dispatch coordination, arrival updates, and service compliance documentation.</li>
+        <li>Booking records are used solely for dispatch coordination, arrival updates, and environmental compliance documentation.</li>
       </ul>
 
-      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">2. Cookie &amp; Tracking Policy</h2>
-      <p>This website uses <strong>zero advertising, retargeting, or third-party tracking cookies</strong>. All booking inputs remain local to your browser until you submit your dispatch request.</p>
-
-      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">3. Terms of Service &amp; Transparent Pricing</h2>
+      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">2. Third-Party Services We Use</h2>
+      <p>To keep your booking reliable and fast, this website uses a minimal set of trusted service providers:</p>
       <ul class="list-disc pl-5 space-y-1">
-        <li>All service rates (per-truckload siphoning, declogging, or hazmat hauling) are confirmed transparently with the client prior to dispatch or on-site inspection—<strong>zero hidden fees</strong>.</li>
+        <li><strong>Google Firebase (Cloud Firestore &amp; Authentication):</strong> Securely stores submitted booking requests so our authorized dispatch staff can respond. Customer booking records are write-only from the public site and restricted to authorized staff accounts.</li>
+        <li><strong>WhatsApp (Meta) / Direct Phone &amp; Viber:</strong> Only activated if you intentionally tap a call or WhatsApp button to send your booking summary directly to our hotline.</li>
+        <li><strong>Google Fonts &amp; Static Asset CDNs (Tailwind CSS, Lucide Icons, GSAP, Three.js):</strong> Used strictly to deliver website fonts, icons, and layout styling.</li>
+      </ul>
+
+      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">3. Cookie &amp; Tracking Policy</h2>
+      <p>This website uses <strong>zero advertising, retargeting, or third-party tracking cookies</strong>. Your in-progress booking draft is stored temporarily in your browser&rsquo;s <code>sessionStorage</code> so you don&rsquo;t lose your inputs if you accidentally switch tabs, and is cleared automatically once your booking is submitted.</p>
+
+      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">4. Terms of Service &amp; Transparent Pricing</h2>
+      <ul class="list-disc pl-5 space-y-1">
+        <li>All service rates (per-truckload siphoning, declogging, or hazardous waste hauling) are confirmed transparently with the client prior to dispatch or on-site inspection—<strong>zero hidden fees</strong>.</li>
         <li>Customers must ensure safe driveway/hose access to the septic vault or kitchen drain before crew arrival.</li>
       </ul>
 
-      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">4. Cancellation &amp; Rescheduling Policy</h2>
+      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">5. Cancellation &amp; Rescheduling Policy</h2>
       <p>You may reschedule or cancel your booking at <strong>zero cost</strong> at any time before the dispatch truck has departed. Please call <a href="tel:09499777000" class="text-brand-700 font-semibold underline">0949-977-7000</a> at least 1 hour before your scheduled slot.</p>
 
-      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">Refunds</h2>
-      <p>Payment is for services actually rendered. If a completed service is disputed, contact us within 7 days and we will review it and settle fairly with you.</p>
-
-      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">5. Data Deletion Request &amp; Business Contact</h2>
-      <p>Under RA 10173, you have the right to request access to or permanent deletion of your booking record at any time. We respond to requests within 30 days. Bookings are processed through Google (Sheets and Gmail) and the site is protected by Cloudflare, including its Turnstile bot check, which may process technical data such as your IP address. Contact our Data Protection / Owner contact:</p>
+      <h2 class="font-display text-lg sm:text-xl font-extrabold text-brand-900 pt-4">6. Data Deletion Request &amp; Business Contact</h2>
+      <p>Under RA 10173, you have the right to request access to or permanent deletion of your booking record at any time. Contact our Data Protection / Owner contact:</p>
       <div class="p-4 rounded-2xl bg-paper text-xs sm:text-sm space-y-1">
-        <p><strong>Business:</strong> A.M. Aliman Siphoning &amp; Plumbing Services</p>
+        <p><strong>Business:</strong> A.M. Aliman Siphoning &amp; Plumbing Services (Compliant Waste Hauling)</p>
         <p><strong>Owner Email:</strong> <a href="mailto:adrianaliman86@gmail.com" class="text-brand-700 font-semibold underline">adrianaliman86@gmail.com</a></p>
         <p><strong>Hotline:</strong> 0949-977-7000 / 0955-116-8000</p>
         <p><strong>Service Area:</strong> Metro Manila &amp; CALABARZON</p>
@@ -121,7 +126,7 @@
         <img src="assets/logo.jpg" alt="A.M. Aliman Logo" class="w-7 h-7 rounded-lg object-cover bg-white">
         <span class="font-display font-extrabold text-base text-white tracking-tight">A.M. Aliman</span>
       </div>
-      <p class="text-[11px]">&copy; 2026 A.M. Aliman &middot; <a href="privacy.html" class="underline hover:text-white">Privacy &amp; terms</a></p>
+      <p class="text-[11px]">&copy; 2026 A.M. Aliman &middot; Compliant waste hauling &middot; <a href="privacy.html" class="underline hover:text-white">Privacy &amp; terms</a></p>
     </div>
   </footer>
 
